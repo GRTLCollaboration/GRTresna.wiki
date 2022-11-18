@@ -1,6 +1,6 @@
 [[Home]]
 
-  -  [[Cababilities]] 
+  -  [[Capabilities]] 
 
   -  [[License]]
 
