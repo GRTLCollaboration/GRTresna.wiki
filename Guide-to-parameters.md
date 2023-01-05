@@ -2,6 +2,6 @@ The `params.txt` file has a lot of crossover with the parameters in GRChombo exa
 
 The params file is also commented with descriptions (where parameter names are not self-explanatory). The parameters are roughly divided into AMR grid parameters, multigrid parameters (which control the number and tolerance of ICSolver loops), boundary conditions, input/output options, and problem specific parameters.
 
-There are also some additional solver options, such as CTTK vs Hybrid CTTK in the include_A2 parameter, setting the sign of K, and deactivating the zero mode (if boundary conditions are fully reflective/periodic).
+There are also some additional solver options, such as CTTK vs Hybrid CTTK in the `include_A2` parameter, setting the sign of K, and deactivating the zero mode (if boundary conditions are fully reflective/periodic).
 
 
