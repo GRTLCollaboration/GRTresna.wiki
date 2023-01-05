@@ -1,0 +1,1 @@
+After compiling Chombo, the Initial Conditions solver can be cloned and compiled.
