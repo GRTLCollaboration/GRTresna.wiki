@@ -1,4 +1,5 @@
 The `make all` command should have created an executable called something like:
+
 `Main_PoissonSolver3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex`
 
 Before executing this binary, the file parameters `output_path` and `pout_path` should be set as the (relative) paths to wherever you would like their respective outputs.
