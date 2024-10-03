@@ -1,0 +1,1 @@
+This will cover things like modifying the matter config (but not a new matter type), the potential, the boundary conditions, other params etc. 
