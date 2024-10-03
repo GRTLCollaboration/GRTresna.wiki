@@ -28,6 +28,8 @@
 
 [[Modifying GRTresna]]
 
+  -  [[Structure of the code]]
+
   -  [[Adding matter types]]
 
   -  [[Adding solver method]]
