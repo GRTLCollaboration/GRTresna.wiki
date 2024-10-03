@@ -14,19 +14,27 @@
 
   -  [[Compiling the InitialConditionSolver]]
 
+  -  [[Run the executable and view output]]
+
+[[Running the examples]]
+
   -  [[Guide to parameters]]
 
   -  [[Running examples]] 
 
-[[Tips and tricks]]
+  -  [[Convergence testing]] 
 
-  -  [[Visualisation tips]]
+  -  [[Visualising outputs]] 
 
-  -  [[Convergence testing]]
+[[Modifying GRTresna]]
 
-  -  [[Useful resources]]
+  -  [[Adding matter types]]
 
-[[Contributing to the InitialConditionSolver]]
+  -  [[Adding solver method]]
+
+  -  [[Adding analytic background solutions]]
+
+[[Contributing to the GRTresna]]
 
   -  [[Updating the code]]
 
