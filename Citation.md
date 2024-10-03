@@ -1,1 +1,3 @@
-Citation
+Citation - copy GRFolres...
+
+CTTK paper and JOSS paper (tbc)
