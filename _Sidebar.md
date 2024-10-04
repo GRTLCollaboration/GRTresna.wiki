@@ -44,4 +44,4 @@
 
   -  [[Coding conventions]]
 
-[[Contact]]
+[[Contact us]]
