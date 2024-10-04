@@ -1,4 +1,4 @@
-Copy and edit GRChombo.
+<span style="color:red"> Copy and edit GRChombo. </span>
 
 We would like users to help us in adding features to the code. However, since we have limited time and resources to put into assisting users and reviewing their codes, our default position is that the code is locked to non-members of the collaboration, and unsolicited requests to add major features will usually be declined. This is in order to maintain the quality of the code.
 
