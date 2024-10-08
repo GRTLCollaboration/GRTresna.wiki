@@ -1,5 +1,3 @@
-Yes, we know, GRTresna is a _small_ code. At first the number of files will seem underwhelming - you will quickly learn where to find things and the structure will make (lots of) sense.
-
 The solver was designed to be easily adapted in two main ways - adding new matter sources, and changing the method for solving the constraints. The structure of the code reflects this; the main object which handles the high-level logic, `GRSolver`, takes template parameters for the method (e.g., `CTTK`) and the matter (e.g., `ScalarField`), and stores one object of each type.
 
 ## Core solver class
