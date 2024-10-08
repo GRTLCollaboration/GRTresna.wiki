@@ -2,9 +2,7 @@ The solver was designed to be easily adapted in two main ways - adding new matte
 
 ## Core solver class
 
-The `GRSolver` class lives in `Source/Core`. It stores most of the important objects, including the data for all grid variables, the simulation parameters, and the elliptic solver (`BiCGStabSolver`) inherited from Chombo. Its main methods are `setup()`, which sets the grids and initialises all the `LevelData` objects, and `run()`, which iteratively executes the various functions of the chosen solver method and checks for convergence.
-
-This function assumes the following structure for all solver methods:
+The `GRSolver` class lives in `Source/Core`. It stores most of the important objects, including the data for all grid variables, the simulation parameters, and the elliptic solver (`BiCGStabSolver`) inherited from Chombo. Its main methods are `setup()`, which sets the grids and initialises all the `LevelData` objects, and `run()`, which executes the following algorithm for all solver methods:
 
 1. Solve (some) analytic part of the constraint equations
 2. Solve (some) elliptic part of the constraint equations
