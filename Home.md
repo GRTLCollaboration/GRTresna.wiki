@@ -2,6 +2,6 @@ We have put together the following set of documentation which we hope will help 
 
 Here are some suggestions on where to start depending on what you want to know:
 
-### I want to know if GRTrensa is the right code for my research project
+### I want to know if GRTresna is the right code for my research project
 
 The current capabilities of the GRTrensa code are detailed on the page [Capabilities](https://github.com/GRTLCollaboration/InitialConditionSolver_public/wiki/Capabilities). There are more detailed descriptions of some key features...
