@@ -8,7 +8,7 @@ The `GRSolver` class lives in `Source/Core`. It stores most of the important obj
 2. Solve (some) elliptic part of the constraint equations
 3. Check for convergence, and return to (1) if not converged.
 
-Note that analytic (elliptic) part can be empty, if the method is fully elliptic (analytic).
+Note that the analytic (elliptic) part can be empty, if the method is fully elliptic (analytic).
 
 ## Method classes
 
