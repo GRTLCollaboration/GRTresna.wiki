@@ -1,4 +1,4 @@
-Copy and edit GRChombo.
+SAM TO EDIT
 
 We hope you appreciate the effort we have made to keep the code consistent and readable. This relies on all contributors adhering to a strict style guide, which is set out below. If you want to contribute code to the repository, it will be judged against these criteria and you will be asked to revise it if they are not met.
 
