@@ -8,14 +8,14 @@ Then, the whole solver should be recompiled so that the desired method is implem
 
 The methods themselves are coded in in the `Source/Method` folder (e.g., `CTTK.impl.hpp`). Each method defines a class, with five corresponding functions. The functions and the variables defined through them are listed below: 
 
-`read_params` : reads the appropriate parameters from the params.txt file 
+- `read_params` : reads the appropriate parameters from the params.txt file 
 
-`solve_analytic` : computes K, Aij, and the EM tensor 
+- `solve_analytic` : computes K, Aij, and the EM tensor 
 
-`set_elliptic_terms` : sets the RHS of the constraint equations and the aCoef (multiplying the constraint variable in the equation) 
+- `set_elliptic_terms` : sets the RHS of the constraint equations and the aCoef (multiplying the constraint variable in the equation) 
 
-`initialise_method_vars`: initialises the multigrid variables to 0 or values from params file 
+- `initialise_method_vars`: initialises the multigrid variables to 0 or values from params file 
 
-`initialise_constraint_vars` : initialises the constraint variables to 0 
+- `initialise_constraint_vars` : initialises the constraint variables to 0 
 
-In order to introduce a new method, the corresponding files should be added into the `Source/Method` folder (e.g. `MyNewMethod.impl.hpp`, `MyNewMethod.hpp`). In addition, the option has to be added to `solver_main.cpp` and the `GNUMakefile`, following the code for the existing examples (e.g., introduce `USE_MYNEWMETHOD`). If new variables are added, more changes will need to be implemented in the rest of the code. 
+In order to introduce a new method, the corresponding files should be added into the `Source/Method` folder (e.g. `MyNewMethod.impl.hpp`, `MyNewMethod.hpp`). In addition, the option has to be added to `solver_main.cpp` and the `GNUMakefile`, following the code for the existing examples (e.g., introduce `USE_MYNEWMETHOD`). If new variables are added, they will need to be introduced in the rest of the code, but the solver can solve any number of equations, provided that the RHS, aCoef and bCoef are defined for all the variables to be solved.  
