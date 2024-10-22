@@ -23,6 +23,8 @@ For the purposes of this page, we will refer to the [params.txt](https://github.
 
 Note that a hash `#` denotes a comment and the rest of the line will not be read, so to activate a parameter this should be removed at the start of the line. Parameters that are unlikely to change are set to defaults, and the corresponding values are commented out in the `params.txt` file so they are easy to identify.
 
+## Solver parameters
+
 ## Filesystem parameters
    * `verbosity` can be set to 0, 1, 2,... . Generally, the higher it is set, the more information is output to the `pout` file from each MPI rank (or just `stdout` if running in serial). GRChombo currently does not do anything different above 2 but the underlying Chombo library may output more up to 5.
    * `chk_prefix` and `plot_prefix` are the directory and filename prefixes for the checkpoint and plot hdf5 files respectively, which will be output during the simulation.
