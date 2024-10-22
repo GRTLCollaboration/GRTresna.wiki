@@ -25,6 +25,50 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 
 ## Solver parameters
 
+* spatiall* y-varying aCoef and bCoef are set in the example itself
+see SetLevelData.cpp, we expect alpha = 1 and beta = -1
+(for pure laplacian, alpha = 0, beta=-1)
+`alpha` = 1.0
+`beta`  = -1.0
+
+* Setup multigrid params
+* `numMGsmooth` = 4 # number of GSRB smooths before and after MG coarsening
+* (not used?) preCondSolverDepth = 1
+* `num_mg`     = 1
+* `numMGIterations` = 4 #this is the number of MG v-cycles in the preconditioner
+* `max_iterations` = 100 #max number of solver iterations
+* `max_NL_iterations` = 100 #non linear outside loop iterations
+* `tolerance`  = 5.0e-7  #solver tolerance for declaring convergence
+* `hang`       = 1.0e-11  #solver tolerance for deciding when we're hung
+
+how to average face-centered coefficients to coarser multigrid levels
+coefficient_average_type = arithmetic
+coefficient_average_type = harmonic
+
+# Read from hdf5 file?
+`input_filename` = Outputs/SourceData_chk000001.3d.hdf5
+`output_path` = Outputs/
+`output_filename` = InitialConditionsFinal.3d.hdf5
+
+in asymptotically flat space set
+initial scale factor a0 = psi_reg**2
+`psi_reg` = 1.0
+positive K means collapsing, negative expanding
+`sign_of_K` = 1
+
+
+choose the solver method
+non-compact source 0, compact source 1
+`method_compact` = 1
+
+for fully reflective or periodic, you might need to deactivate zero mode (only if solving for psi)
+`deactivate_zero_mode` = 0 (do we want to include this? Maybe no..)
+
+do you want to include A^2 in K^2 and not solve Ham constraint for psi?
+include_A2 = 0 (This is not used anymore)
+
+For the other parameters, we refer to the GRChombo wiki:
+
 ## Filesystem parameters
    * `verbosity` can be set to 0, 1, 2,... . Generally, the higher it is set, the more information is output to the `pout` file from each MPI rank (or just `stdout` if running in serial). GRChombo currently does not do anything different above 2 but the underlying Chombo library may output more up to 5.
    * `chk_prefix` and `plot_prefix` are the directory and filename prefixes for the checkpoint and plot hdf5 files respectively, which will be output during the simulation.
@@ -65,74 +109,8 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
    * `vars_parity`: If reflective boundary conditions are chosen the user must specify the parity of each variable at each boundary in vars_parity. 1,2,3 = odd $x$, $y$, $z$ and 4,5,6 = odd $xy$, $yz$, $xz$. If a variable is even under all xyz directions it is set to `vars_parity = 0`. Each component of the vector corresponds to a variable in UserVariables.hpp. Note that the order should be the same as the one in UserVariables.hpp. The same should be provided for `DiagnosticVariables`.
    * If mixed boundaries are selected, the number of extrapolating variables `num_extrapolating_vars` and their names `extrapolating_vars` should be specified along with the order of extrapolation `extrapolation_order`. The remaining variables will be assumed to be Sommerfeld and so any asymptotic values for these must also be provided as above.
 
-## Evolution parameters
 
-* `dt_multiplier` is the factor you need to multiply the level spatial step size `dx` to get the time step size `dt`. This is sometimes known as the CFL (Courant-Friedrichs-Lewy) or just Courant factor. For most GR problems, this will probably need to be less than 0.5 for stability and usually 0.25 is a reasonable choice.
-* `stop_time` is the coordinate time up to which the simulation is run.
-* `max_steps` is a cut-off for the maximum number of coarse time steps so that the program does not run out of control.
-* `max_spatial_derivative_order` defines the order of the spatial finite differencing stencils, and can be 4 or 6. The latter is probably required for obtaining high quality waveforms. (Note that the time evolution is always 4th order Kreiss-Oliger, and that the 6th order stencils will only be used for the evolution, and not diagnostics.)
-* `nan_check` is a bool, and usually set to 1 to make sure the code checks for instabilities and exits normally. You may wish to turn this off (ie, set it to 0) for debugging or for final (well-tested) production runs, but it is strongly advised during development.
-
-### Gauge conditions for CCZ4/BSSN
-* The included CCZ4 class uses the following slicing condition:
-
-$$
-\partial_t \alpha = a_1 \beta^k \partial_k \alpha - a_2 \alpha^{a_3}(K -
-2\Theta)
-$$
-
-<!--
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://latex.codecogs.com/svg.latex?%5Ccolor%7Bwhite%7D%20%20%5Cpartial_t%20%5Calpha%20%3D%20a_1%20%5Cbeta%5Ek%20%5Cpartial_k%20%5Calpha%20-%20a_2%20%5Calpha%5E%7Ba_3%7D(K%20-%0A%20%202%5CTheta)">
-    <img alt="Slicing condition: Eq. (28) in https://arxiv.org/abs/2112.10567" src="https://latex.codecogs.com/svg.latex?%20%20%5Cpartial_t%20%5Calpha%20%3D%20a_1%20%5Cbeta%5Ek%20%5Cpartial_k%20%5Calpha%20-%20a_2%20%5Calpha%5E%7Ba_3%7D(K%20-%0A%20%202%5CTheta)">
-  </picture>
-</div>
--->
-
-* `lapse_power` is the power $a_3$. $a_3$ = 1.0 corresponds to 1+log slicing.
-* `lapse_coeff` is the coefficient $a_2$ on the right hand side. $a_2$ = 2.0 corresponds to 1+log slicing.
-* `lapse_advec_coeff` is the coefficient of advection terms $a_1$ in the lapse condition. To use the "advective" version of 1+log slicing (which is covariant), set this to 1.0 and to use the more conventional version set it to 0.0.
-* The included CCZ4 class uses the following shift condition:
-
-$$
-\partial_t\beta^i = b_1\beta^k\partial_k\beta^i + b_2 B^i,\quad
-\partial_tB^i = b_1(\beta^k\partial_kB^i 
-    - \beta^k\partial_k\hat{\Gamma}^i)  
-    + \partial_t\hat{\Gamma}^i - \eta B^i,
-$$ 
-
-<!--
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://latex.codecogs.com/svg.latex?%5Ccolor%7Bwhite%7D%5Cpartial_t%5Cbeta%5Ei%20%3D%20b_1%5Cbeta%5Ek%5Cpartial_k%5Cbeta%5Ei%20%2B%20b_2%20B%5Ei%2C%5Cquad%0A%5Cpartial_tB%5Ei%20%3D%20b_1(%5Cbeta%5Ek%5Cpartial_kB%5Ei%20%0A%20%20%20%20-%20%5Cbeta%5Ek%5Cpartial_k%5Chat%7B%5CGamma%7D%5Ei)%20%20%0A%20%20%20%20%2B%20%5Cpartial_t%5Chat%7B%5CGamma%7D%5Ei%20-%20%5Ceta%20B%5Ei%2C">
-    <img alt="Shift conditions: Eqs. (30)-(31) in https://arxiv.org/abs/2112.10567" src="https://latex.codecogs.com/svg.latex?%5Cpartial_t%5Cbeta%5Ei%20%3D%20b_1%5Cbeta%5Ek%5Cpartial_k%5Cbeta%5Ei%20%2B%20b_2%20B%5Ei%2C%5Cquad%0A%5Cpartial_tB%5Ei%20%3D%20b_1(%5Cbeta%5Ek%5Cpartial_kB%5Ei%20%0A%20%20%20%20-%20%5Cbeta%5Ek%5Cpartial_k%5Chat%7B%5CGamma%7D%5Ei)%20%20%0A%20%20%20%20%2B%20%5Cpartial_t%5Chat%7B%5CGamma%7D%5Ei%20-%20%5Ceta%20B%5Ei%2C">
-  </picture>
-</div>
--->
-
-* `shift_advec_coeff` is the coefficient of advection terms b₁ in the shift
-  condition. You'll usually want to set this to 0.0 or 1.0.
-* `shift_Gamma_coeff` is the coefficient b₂ on the right hand side of the first equation. The default is 0.75 which sets the speeds of the gauge modes to 1.0 asymptotically far away.
-* `eta` is the coefficient $\eta$ of the damping term in the second equation. For the hyperbolic Gamma-driver shift condition, set this to something on the order of $1/(2M)$ where $M$ is the ADM mass of the spacetime.
-
-### CCZ4 and matter specific params
-For more information about CCZ4 and the conventions used, see [[ arXiv:1106.2254 | https://arxiv.org/abs/1106.2254 ]] and [[ arXiv:1307.7391 | https://arxiv.org/abs/1307.7391 ]].
-* `formulation = 1` corresponds to BSSN and `formulation = 0` corresponds to CCZ4.
-* `kappa1`, `kappa2` and `kappa3` correspond to the 3 kappa values in [[ arXiv:1106.2254 | https://arxiv.org/abs/1106.2254 ]] for CCZ4. To run BSSN they must be set to zero (GRChombo enforces this at runtime if `formulation = 1`).
-  * Constraint violating modes are damped for `kappa1` > 0 and `kappa2` > -1.
-  * `kappa3 = 1` corresponds to a fully covariant formulation but, in general, is not stable for spacetimes with black holes or ones where black holes form dynamically in the evolution (although see below).
-* `covariantZ4 = 0` corresponds to the original CCZ4 system in [[ arXiv:1106.2254 | https://arxiv.org/abs/1106.2254 ]]. Setting it to 1, replaces $\kappa_1$ with $\kappa_1/\alpha$ as described in equation 27 of [[ arXiv:1307.7391 | https://arxiv.org/abs/1307.7391 ]]. This allows the stable evolution of black hole spacetimes with $\kappa_3 = 1$ which means you can keep spatial covariance.
-* `sigma` is the coefficient for Kreiss-Oliger numerical dissipation and should be $\mathcal{O}(\Delta x/\Delta t)$. For details on GRChombo's implementation, see §3.2.3 of [[ Katy Clough's PhD thesis | https://arxiv.org/abs/1704.06811 ]]. It cannot be made arbitrarily large as above a certain value it affects the solution. In order to guarantee stability, it must not exceed $2\Delta x/\Delta t$ (see Eq. (9.9.7) in [[ Alcubierre | https://link.springer.com/article/10.1007/s10714-011-1195-5``]]) but even close to that value it can cause instability. 
-*(PRO TIP: In general more dissipation is always helpful in reducing boundary errors, but if you see the "checkerboard of death" - an instability in which alternate cells are growing in opposite directions - you probably have it set too high.)*
-* `min_chi` and `min_lapse` set floors for these components of the CCZ4 evolution. In general these quantities should be positive definite. Note that for cosmological spacetimes, where the value of the lapse and shift are related to the scale factor and may change exponentially, these limits may need to be disabled or lowered.
 * `G_Newton` is the Gravitational Constant, $G$, in geometric units. The default is 1.0, but if you have a field with a very small energy density, you may wish to keep the field values of order 1 and absorb the smallness into $G$.
-
-## Extraction params
-
-See the guidance at [[Extraction and integration | Extraction and integration]].
-
-Copy relevant ones from GRChombo wiki for the grid. Add new ones.
 
 
 JOSU TO DO AND TIDY PARAMS MATT TO HELP
