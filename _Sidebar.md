@@ -14,27 +14,27 @@
 
   -  [[Compiling the InitialConditionSolver]]
 
-  -  [[Run the executable and view output]]
+  -  [[Run the executable and view output - AREEF]]
 
-[[Running the examples]]
+[[Running the examples - AREEF]]
 
-  -  [[Guide to parameters]]
+  -  [[Guide to parameters - JOSU]]
 
-  -  [[Running examples]] 
+  -  [[Running examples - AREEF]] 
 
-  -  [[Convergence testing]] 
+  -  [[Convergence testing - JOSU/MATT]] 
 
-  -  [[Visualising outputs]] 
+  -  [[Visualising outputs - AREEF]] 
 
-[[Modifying GRTresna]]
+[[Modifying GRTresna - KATY]]
 
   -  [[Structure of the code]]
 
-  -  [[Adding matter types]]
+  -  [[Adding matter types - ZIPENG]]
 
   -  [[Adding solver method]]
 
-  -  [[Adding analytic background solutions]]
+  -  [[Adding analytic background solutions - KATY]]
 
 [[Contributing to the GRTresna]]
 
