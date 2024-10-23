@@ -4,7 +4,7 @@ The desired method is chosen in the `GNUMakefile`, by leaving the line with the 
 
 `cxxcppflags = -DUSE_CTTKHybrid` 
 
-Then, the command `make realclean` should be used after which the whole solver should be recompiled so that the desired method is implemented in the compilation.  
+Then, the command `make realclean` should be used on the terminal after which the whole solver should be recompiled so that the desired method is implemented in the compilation.  
 
 The methods themselves are coded in in the `Source/Method` folder (e.g., `CTTK.impl.hpp`). Each method defines a class, with five corresponding functions. The functions and the variables defined through them are listed below: 
 
