@@ -1,4 +1,6 @@
-AREEF
+AREEF -> Changing params file/ matter profile/ potential
+
+
 
 The `make all` command should have created an executable called something like:
 
