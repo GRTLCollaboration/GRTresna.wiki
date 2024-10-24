@@ -28,7 +28,7 @@
 
 [[Modifying GRTresna - KATY]]
 
-  -  [[Structure of the code]]
+  -  [[Structure of the code | Structure of the code SAM]]
 
   -  [[Adding matter types - ZIPENG]]
 
