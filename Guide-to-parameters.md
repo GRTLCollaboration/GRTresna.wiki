@@ -1,5 +1,4 @@
 Although many of the parameters in the `params.txt` file are self explanatory and commented, this page aims to provide a comprehensive description of all the non-problem-specific parameters available in the existing examples.
-A useful pdf guide on this topic from the latest GRChombo training day can be found in [[Useful resources | Useful resources]].
 
 # Checking parameters are sensible
 
