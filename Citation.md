@@ -1,3 +1,7 @@
-Citation - copy GRFolres...
+We would be grateful if, when using GRTresna, you cited our work. This ensures that all our developers get credit for the code.
 
-CTTK paper and JOSS paper (tbc)
+The citation for the GRTresna papers we have submitted for review in JOSS is:
+
+[tbc]
+
+You should also cite [this CTTK paper](https://inspirehep.net/literature/2107173) if you use that method.
