@@ -1,1 +1,1 @@
-Copyright GRTL collaboration 2024
+Copyright GRTL Collaboration 2024
