@@ -1,4 +1,4 @@
-After compiling Chombo, the Initial Conditions solver can be cloned and compiled.
+After compiling Chombo, GRTresna can be cloned and compiled.
 
 To clone the repository, use the command
 
