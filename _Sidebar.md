@@ -26,7 +26,7 @@
 
   -  [[Visualising outputs - AREEF | Visualising outputs]] 
 
-[[Modifying GRTresna - AREEF | Modifying GRTresna]]
+[[Modifying GRTresna | Modifying GRTresna]]
 
   -  [[Structure of the code | Structure of the code]]
 
