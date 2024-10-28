@@ -4,7 +4,7 @@ In the current version of the code we include Bowen York data (see below), but w
 
 ### Bowen York data
 
-[Bowen and York](https://inspirehep.net/literature/163193) found the following closed form solutions to the momentum constraint equation:
+[Bowen and York](https://inspirehep.net/literature/163193) found closed form solutions to the momentum constraint equation
 
 $`\partial^j\partial_j W^i + \frac{1}{3}\partial^i\partial_j W^j = 0 `$
 
