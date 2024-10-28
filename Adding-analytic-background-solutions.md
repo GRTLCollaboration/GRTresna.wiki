@@ -4,10 +4,11 @@ In the current version of the code we include Bowen York data (see below), but w
 
 ### Bowen York data
 
-[Bowen and York](https://inspirehep.net/literature/163193) found the following closed form solutions to the Momentum constraint equation:
+[Bowen and York](https://inspirehep.net/literature/163193) found the following closed form solutions to the momentum constraint equation:
 
 $`\partial^j\partial_j W^i + \frac{1}{3}\partial^i\partial_j W^j = 0 `$
-in the case in which the metric is conformally flat and $K=$constant
+
+in the case in which the metric is conformally flat and $K=$ constant
 
 For a boosted BH
 $` W^i = -\frac{1}{4r}\left(7\mathcal{P}^i+l^i l_j\mathcal{P}^j\right) `$
