@@ -20,7 +20,7 @@ To compile the solver, navigate to the GRTresna folder (with the file 'GNUmakefi
 
     make all -j 8
 
-This will make the code in parallel using 8 ranks. If any compiler options are changed, all executables should be removed with
+This will make the code in parallel using 8 ranks. If any compiler options are changed (and if you have changed the solution method ie CTTK to CTT), all executables should be removed with
 
     make realclean
 
