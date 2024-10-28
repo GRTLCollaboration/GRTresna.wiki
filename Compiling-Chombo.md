@@ -1,4 +1,4 @@
-The InitialConditionSolver is designed to work with the adapted version of Chombo 3.2 from the GRChombo collaboration from [this git repository](https://github.com/GRChombo/Chombo).
+GRTresna is designed to work with the adapted version of Chombo 3.2 from the GRTL Collaboration from [this git repository](https://github.com/GRTLCollaboration/Chombo).
 
 The variables used by the Chombo build system can be set by creating a file `Make.defs.local` in the directory
 
@@ -8,7 +8,7 @@ This file does not exist so you need to create it either by copying the file Mak
 
     cp Make.defs.local.template Make.defs.local
 
-or (which may be easier) by copying one of the example Make.defs.local files for a cluster similar to your own in the [[InstallNotes/MakeDefsExamples folder | https://github.com/GRChombo/GRChombo/tree/master/InstallNotes/MakeDefsLocalExamples]] of GRChombo. This folder contains examples for Make.defs.local files for machines we have already run GRChombo on.
+or (which may be easier) by copying one of the example Make.defs.local files for a cluster similar to your own in the [[InstallNotes/MakeDefsExamples folder | https://github.com/GRChombo/GRChombo/tree/master/InstallNotes/MakeDefsLocalExamples]] of GRChombo. This folder contains examples for Make.defs.local files for machines we have already run GRChombo on, and the set up should be similar for GRTresna.
 
 As noted in [[Prerequisites|Prerequisites]], there are several module files that you may need to load first, depending on your cluster. For example, the Intel and GCC compilers, a parallel HDF5 library and Intel MKL.
 
@@ -63,7 +63,7 @@ Once the Make.defs.local file has been created go to Chombo/lib/ and run
 
     make all -j 8
 
-This compiles in parallel on 8 ranks, and should compile and run without errors. See [[Compilation FAQ|Compilation FAQ]] for advice on common problems. The Chombo README file also provides some hints for compilation.
+This compiles in parallel on 8 ranks, and should compile and run without errors. See [Compilation FAQ](https://github.com/GRTLCollaboration/GRChombo/wiki/Compilation-FAQ) for advice on common problems. The Chombo README file also provides some hints for compilation.
 
 This will also compile the tests which is a good thing to do once but subsequently it is faster to only compile the library by invoking
 
