@@ -8,14 +8,24 @@ or, if using SSH authentication,
 
     git@github.com:GRChombo/InitialConditionSolver_public.git
 
+If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRTresna repository unless you have contacted us about an update.
+
 The CHOMBO_HOME shell variable should then be set as the (absolute) path to the lib folder in Chombo, using the command
 
     export CHOMBO_HOME=/path/to/Chombo/lib/
 
-To compile the Solver, navigate to the InitialConditionSolver folder (with the file 'GNUmakefile') and run
+This can also be added to the `.bashrc` or `.profile` file in your home directory so it is set automatically each time you login.
 
-    make all
+To compile the solver, navigate to the GRTresna folder (with the file 'GNUmakefile') and run
 
-If any compiler options are changed, all executables can be removed with
+    make all -j 8
+
+This will make the code in parallel using 8 ranks. If any compiler options are changed, all executables should be removed with
+
+    make realclean
+
+Or if you have only made small changes
 
     make clean
+
+may be sufficient.
