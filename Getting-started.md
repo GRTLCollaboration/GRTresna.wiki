@@ -1,4 +1,4 @@
-The Initial Conditions Solver is written in C++, and is built on the Chombo code's PDE solvers. To use the Initial Conditions Solver, the following steps are needed:
+GRTresna is written in C++, and is built on the Chombo code's elliptic PDE solvers. To use it, the following steps are needed:
 
 1. Installing [Prerequisites](https://github.com/GRChombo/InitialConditionSolver_public/wiki/Prerequisites)
 2. Cloning and [Compiling Chombo](https://github.com/GRChombo/InitialConditionSolver_public/wiki/Compiling-Chombo)
