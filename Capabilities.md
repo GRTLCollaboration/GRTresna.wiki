@@ -1,39 +1,27 @@
-Copy GRChombo and modify.
-
-GRTresna is a code for solving initial conditions for numerical relativity simulations. This means that it solves the constraint equations in numerical relativity for valid the initial data which will be used to evolve in the evolution code.
+Any arbitrarily chosen data for the metric and sources will not necessarily be physical. The purpose of GRTresna is to solve the initial conditions equations to generate data which is consistent with the Hamiltonian and Momentum constraints of GR. This initial data can then be used in a time evolution using numerical relativity codes like GRChombo.
 
 GRTresna takes full advantage of modern parallel computing techniques, being built on the Chombo code for the solution of general partial differential equations. Its features include full adaptive mesh refinement (AMR) with block structured Berger-Rigoutsos grid generation which supports non-trivial "many-boxes-in-many-boxes" meshing hierarchies, and massive parallelism through the Message Passing Interface (MPI).
 
-Further details on the code, its developers and their work can be found on our website www.grchombo.org. This is a good place to go to understand what types of problems the code can be used for. 
+## Current features in the public code
 
-## Current key features in the public code
-* CTT
+GRTresna solves both the Hamiltonian and Momentum constraints of GR under a number of specific conditions - currently it works for a superposition of two black holes (Bowen York initial data) and/or a scalar field matter source configuration, with either asymptotically flat or periodic boundary conditions. It assumes the metric is conformally flat ($\tilde \gamma_ij = \delta_ij$).
 
-* CTTK
+It outputs data in an hdf5 format that can be read in as a starting checkpoint file for GRChombo time evolution (and could be adapted for other codes with hdf5 input). A regrid condition can be set to activate adaptive mesh refinement for higher resolution in areas of interest. The code currently supports 2nd order finite differencing in space and the method of solving the elliptic equations is inherently second order.
 
-* CTTKHybrid
+The scalar field and its time derivative can be specified generally, although for periodic spacetimes there are additional integrability constraints on the initial data that should be satisfied for solutions to exist. Please refer to [this paper](https://inspirehep.net/literature/2107173) for more details. 
 
-* Matter
+The code has the option to use either the CTT or CTTK methods of solving the equations, or a method that we call CTTK Hybrid. Please refer to the documentation for further details. 
 
-* Boundary conditions
-    - periodic boundary conditions,
-    - non periodic boundary conditions that allow outgoing waves (Sommerfeld), holding the boundary values constant (static), extrapolation at linear and zeroth order, and the enforcement of reflective symmetries (e.g., because the domain is symmetric in x -> -x).
-
-* Finite differencing scheme - the code currently supports both 4th order and 6th order finite differencing in space. The latter has been found to be necessary for high fidelity BH waveforms. Time updates always use the 4th order Runge-Kutta scheme.
-
-* Checkpointing is available to allow the user to save intermediate timesteps for restart in a simulation.
-
-* Diagnostics
-
-## Features coming soon to the public code but available now on branches (at user's own risk!)
-
-* Fluid
-
-* 
+Whilst for matter sources we currently only have a scalar field, the methods are templated such that one could replace this straightforwardly with another matter type by copying the scalar field and changing the methods to calculate its energy density and momentum density appropriately.
 
 ## Forthcoming features
 
 The following are things for which we know code exists in some form with some member(s) of the collaboration. Our goal is always to add code to the public repository after a reasonable period of testing (usually after a research article using the code has been accepted for publication). However, there is sometimes a lag in this happening since we have higher standards for public code that often necessitate a rewrite of even working and well-tested code. If you plan to develop one of these features we suggest you [[Contact us | Contact us]] to see if we already have code that we can share with you (at your own risk!).
 
-* XCTS
+* XCTS - this alternative solution methods is being implemented by Liina Cheng-Jukko (KCL)
+
+* Proca fields - these will be added by Zipeng Wang (JHU)
+
+* Read in data from hdf5 or text files - these methods will be added by Areef Waeming (QMUL)
+
 
