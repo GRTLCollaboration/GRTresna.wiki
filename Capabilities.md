@@ -20,6 +20,8 @@ The following are things for which we know code exists in some form with some me
 
 * XCTS - this alternative solution methods is being implemented by Liina Cheng-Jukko (KCL)
 
+* Non conformal flatness - this will be added by Sam Brady (QMUL)
+
 * Proca fields - these will be added by Zipeng Wang (JHU)
 
 * Read in data from hdf5 or text files - these methods will be added by Areef Waeming (QMUL)
