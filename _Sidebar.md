@@ -34,7 +34,7 @@
 
   -  [[Adding solver method]]
 
-  -  [[Adding analytic background solutions - KATY | Adding analytic background solutions]]
+  -  [[Adding analytic background solutions]]
 
 [[Contributing to GRTresna]]
 
