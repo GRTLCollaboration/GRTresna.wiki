@@ -4,6 +4,8 @@ In the current version of the code we include Bowen York data (see below), but w
 
 ### Bowen York data
 
+This is currently implemented in the file `Source/Core/Curvature.cpp`.
+
 [Bowen and York](https://inspirehep.net/literature/163193) found closed form solutions to the momentum constraint equation
 
 $`\partial^j\partial_j W^i + \frac{1}{3}\partial^i\partial_j W^j = 0 `$
