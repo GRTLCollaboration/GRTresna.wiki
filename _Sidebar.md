@@ -12,7 +12,7 @@
 
   -  [[Compiling Chombo]]
 
-  -  [[Compiling the InitialConditionSolver]]
+  -  [[Compiling GRTresna]]
 
   -  [[Run the executable and view output - AREEF | Run the executable and view output]]
 
