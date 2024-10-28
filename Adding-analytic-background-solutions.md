@@ -26,6 +26,8 @@ One then reconstructs the longitudinal part of the traceless extrinsic curvature
 
 $` \bar{A}^{ij}_\mathrm{L} = \frac{3}{2r^2}\left[n^i\mathcal{P}^j + n^j\mathcal{P}^i +n_k\mathcal{P}^k\left(n^in^j-\delta^{ij}\right)\right] - \frac{3}{r^3}\left(\epsilon_{ilk}n_j + \epsilon_{jlk}n_i\right)n^l \mathcal{S}^k `$.
 
-For such boosted and/or rotating black holes, the data will no longer solve the Hamiltonian constraint and one needs to numerically solve that with the full $A_{ij}$ solutions as the source
+For such boosted and/or rotating black holes, the data will no longer solve the Hamiltonian constraint
 
-$` \bar{D}^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$.
+$` \bar{D}^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$
+
+and so one needs to numerically solve that with the full $A_{ij}$ solutions as the source (that is, the Bowen York terms do need to be included here, unlike in the momentum constraint).
