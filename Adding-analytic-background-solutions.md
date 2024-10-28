@@ -1,4 +1,4 @@
-In GRTresna we are free to include non trivial solutions for the transverse traceless parts of the extrinsic curvature $A_{ij}$.
+In GRTresna we are free to include non trivial solutions for the transverse traceless parts of the extrinsic curvature $\bar A_{ij}$.
 
 In the current version of the code we include Bowen York data (see below), but we have made it possible to extend or replace this with other solutions. In particular one could implement large perturbations that in the small amplitude limit would be gravitational wave-like data, as has been done previously in cosmological scenarios in [this paper](https://inspirehep.net/literature/2612925) and [this one](https://inspirehep.net/literature/1644318).
 
