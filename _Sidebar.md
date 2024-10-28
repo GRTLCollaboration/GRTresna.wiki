@@ -36,7 +36,7 @@
 
   -  [[Adding analytic background solutions - KATY | Adding analytic background solutions]]
 
-[[Contributing to the GRTresna]]
+[[Contributing to GRTresna]]
 
   -  [[Updating the code]]
 
