@@ -2,13 +2,13 @@ Copy the GRChombo instructions - e.g. pseudocolour, slice...
 
 What can you plot?
 
-- Give a plot from example
+- Give a plot from example (wait for the example...)
 
 Chombo outputs checkpoint and plot files in hdf5 format. There are several options for viewing and processing such files, but we generally use VisIt, ParaView or yt.
 
-A useful pdf guide on this topic from the previous GRChombo training day can be found in [[Useful resources | Useful resources]].
+A useful pdf guide on this topic from the previous GRChombo training day can be found in [Useful resources](https://github.com/GRTLCollaboration/GRChombo/wiki/Useful-resources).
 
-As an example, we will handle the hdf5 output by using VisIt to visualise it. For ParaView and yt users, please see the guide given [here](https://github.com/GRTLCollaboration/GRChombo/wiki/Visualising-outputs).
+As an example, we will handle the hdf5 output by using VisIt to _visualise it_. For ParaView and yt users, please see the guide given [here](https://github.com/GRTLCollaboration/GRChombo/wiki/Visualising-outputs).
 
 ## Using Visit
 
@@ -57,7 +57,7 @@ There are VisIt tutorials which will help to discover all the functionality, see
 
 http://www.visitusers.org/index.php?title=Short_Tutorial
 
-See our tips for making good visualisations in [[Visualisation tips | Visualisation tips]]. Feel free to add to them!
+See our tips for making good visualisations in [Visualisation tips](https://github.com/GRTLCollaboration/GRChombo/wiki/Visualisation-tips). Feel free to add to them!
 
 There are a number of example scripts for processing GRChombo files using the VisIt command line here:
 
