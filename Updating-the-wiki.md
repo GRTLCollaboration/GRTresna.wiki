@@ -1,5 +1,3 @@
-Copy and edit GRChombo.
-
 Please help us to make this Wiki more useful!
 
 ### Wiki etiquette
@@ -10,7 +8,7 @@ Unlike Wikipedia, we don't have an army of people monitoring updates to our Wiki
 
 > Other users have found that the code compiled better with the options xxx and yyy. [Note by MyName, 1/1/2018] 
 
-However, if you want to add additional material, or fix an obvious typo, please go ahead - we really welcome your input. In particular, please add your findings to the [[tips and tricks|Tips and tricks]] sections, especially [[Compilation FAQ|Compilation FAQ]].
+However, if you want to add additional material, or fix an obvious typo, please go ahead - we really welcome your input. 
 
 ### Target audience
 
