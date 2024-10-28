@@ -42,6 +42,6 @@
 
   -  [[Updating the wiki]]
 
-  -  [[Coding conventions]]
+  -  [[Coding conventions - SAM |Coding conventions]]
 
 [[Contact us]]
