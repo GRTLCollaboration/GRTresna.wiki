@@ -10,7 +10,7 @@ or, if using SSH authentication,
 
 If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRTresna repository unless you have contacted us about an update.
 
-The CHOMBO_HOME shell variable should then be set as the (absolute) path to the lib folder in Chombo, using the command
+The `CHOMBO_HOME` shell variable should then be set as the (absolute) path to the lib folder in Chombo, using the command
 
     export CHOMBO_HOME=/path/to/Chombo/lib/
 
