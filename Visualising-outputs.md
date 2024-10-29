@@ -1,9 +1,3 @@
-Copy the GRChombo instructions - e.g. pseudocolour, slice...
-
-What can you plot?
-
-- Give a plot from example (wait for the example...)
-
 Chombo outputs checkpoint and plot files in hdf5 format. There are several options for viewing and processing such files, but we generally use VisIt, ParaView or yt.
 
 A useful pdf guide on this topic from the previous GRChombo training day can be found in [Useful resources](https://github.com/GRTLCollaboration/GRChombo/wiki/Useful-resources).
@@ -52,6 +46,10 @@ A useful tutorial on running VisIt in parallel in client server mode, where one 
 VisIt has a GUI interface, so it is (sort of) intuitive. Opening a file should allow you to view the series of hdf5 outputs as a time series, without having to select any special options.
 
 The most useful plots for our data are Pseudocolour plots, using the Operators->Slice operators to view a slice (adjust the intercept to the centre of the grid) and Operators->Elevate to make the plot 3D, but the things you can do with VisIt are pretty limitless.
+
+_**A sample Pseudocolour plot from the exercise with a slicing operator.**_
+(To be added)
+
 
 There are VisIt tutorials which will help to discover all the functionality, see for example the ATPESC 2016 workshop which also has a youtube video:
 
