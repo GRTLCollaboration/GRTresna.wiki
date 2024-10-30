@@ -12,4 +12,8 @@ The executable can then be run locally or submitted via a batch script on a remo
 
 ## Modifying existing examples
 
-Copy one of the existing examples and rename the directory
+Copy one of the existing examples and rename the directory, e.g.,
+
+    cp -r example/ cooler_example/
+
+Changing the params file/ matter profile/ potential in your own example directory
