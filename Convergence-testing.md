@@ -4,8 +4,8 @@ MATT and JOSU
 
 In the output file "constraint_error.txt" you can find the norm of the relative error of the Hamiltonian and momentum constraints for each iteration of the solver. Although this is indicative of the reduction in constraint errors as the solver progresses, **it is highly important that you also check the convergence of the final output**. That is, you should confirm that the solution shows the expected 2nd order convergence as you increase the resolution. 
 
-# Demonstrating 2nd order convergence
+Given that the constraints tend to zero in the continuum limit, this means you need only obtain solutions at two different resolutions. Ideally you want the difference in resolution between the two solutions to be the same at every point on the grid, however this is of course tricky with AMR. Normally the best you can do is toggle the tagging criteria such that each refinement level covers roughly the same area, as you do when convergence testing during the evolution (see [convergence testing](https://github.com/GRTLCollaboration/GRChombo/wiki/Convergence-testing) for the evolution code). As the solver does not directly output the constraints, one then has to input the initial data into GRChombo to obtain the t=0 constraint data (make sure you include "Mom" and "Ham" as output variables in the parameter script!). From there it is standard procedure to perform a 1D local convergence test along one (or several) lines through your grid.
 
-Given that the constraints tend to zero in the continuum limit, this means you need only obtain solutions at two different resolutions. As the solver does not directly output the constraints, one then has to input the initial data into GRChombo to obtain the t=0 constraint data (make sure you include "Mom" and "Ham" as output variables in the parameter script!). From there it is standard procedure to perform a 1D local convergence test along one (or several) lines through your grid.
+
 
  
