@@ -1,25 +1,5 @@
 Although many of the parameters in the `params.txt` file are self explanatory and commented, this page aims to provide a comprehensive description of all the non-problem-specific parameters available in the existing examples.
 
-# Checking parameters are sensible
-
-A useful feature in GRChombo is the ability to run a quick check on the validity of the parameters before a job is submitted to the batch system. Such a check is small enough to run on the login nodes of most systems without creating too much of a load, and ensures the job will not fail immediately due to parameter related errors.
-
-This is done by passing the -check_params flag i.e. by running something like the following command:
-
-`mpiexec /path/to/exec.ex /path/to/params.txt -check_params`
-
-Note that the checks mostly just ensure that the simulation will run and in particular don't tell you if you are doing something very inefficient with regard to the parallelisation of the run. More detailed information about load balancing using the grid parameters is provided on the [[performance optimisation | Performance optimisation]] page. These parameters are essential for using computing time efficiently, so this is highly recommended reading!
-
-# Updating parameters during a run
-
-Most parameters can in principle be updated on restart from checkpoint, except those related to the Grid Setup and any initial conditions (which obviously require a restart from t=0). 
-
-However, one should take care when updating `block_factor` and `max_grid_size` as this can cause issues with regridding at later times (usually seen as the boxes becoming "stuck" at certain positions). Also changing the gauge or dissipation parameters will generally cause unphysical transients and so is not recommended (although we do not prohibit it).
-
-# Guide to specific parameters
-
-For the purposes of this page, we will refer to the [params.txt](https://github.com/GRChombo/GRChombo/blob/main/Examples/BinaryBH/params.txt) in the current BinaryBH example. See also [[Running the BinaryBH example|Running the BinaryBH example]].
-
 Note that a hash `#` denotes a comment and the rest of the line will not be read, so to activate a parameter this should be removed at the start of the line. Parameters that are unlikely to change are set to defaults, and the corresponding values are commented out in the `params.txt` file so they are easy to identify.
 
 ## Solver parameters
@@ -32,14 +12,15 @@ see SetLevelData.cpp, we expect alpha = 1 and beta = -1
 
 * Setup multigrid params
 * `numMGsmooth` = 4 # number of GSRB smooths before and after MG coarsening
-* (not used?) preCondSolverDepth = 1
-* `num_mg`     = 1
-* `numMGIterations` = 4 #this is the number of MG v-cycles in the preconditioner
-* `max_iterations` = 100 #max number of solver iterations
 * `max_NL_iterations` = 100 #non linear outside loop iterations
 * `tolerance`  = 5.0e-7  #solver tolerance for declaring convergence
 * `hang`       = 1.0e-11  #solver tolerance for deciding when we're hung
 
+
+* (not used?) preCondSolverDepth = 1
+* `num_mg`     = 1
+* `numMGIterations` = 4 #this is the number of MG v-cycles in the preconditioner
+* `max_iterations` = 100 #max number of solver iterations
 how to average face-centered coefficients to coarser multigrid levels
 coefficient_average_type = arithmetic
 coefficient_average_type = harmonic
@@ -63,10 +44,7 @@ non-compact source 0, compact source 1
 for fully reflective or periodic, you might need to deactivate zero mode (only if solving for psi)
 `deactivate_zero_mode` = 0 (do we want to include this? Maybe no..)
 
-do you want to include A^2 in K^2 and not solve Ham constraint for psi?
-include_A2 = 0 (This is not used anymore)
-
-For the other parameters, we refer to the GRChombo wiki:
+For the other parameters, we refer to the GRChombo wiki, which describes those [params.txt](https://github.com/GRChombo/GRChombo/blob/main/Examples/BinaryBH/params.txt) in the current BinaryBH example.
 
 ## Filesystem parameters
    * `verbosity` can be set to 0, 1, 2,... . Generally, the higher it is set, the more information is output to the `pout` file from each MPI rank (or just `stdout` if running in serial). GRChombo currently does not do anything different above 2 but the underlying Chombo library may output more up to 5.
