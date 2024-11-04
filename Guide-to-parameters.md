@@ -13,9 +13,8 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 `output_filename = InitialConditionsFinal.3d.hdf5` is the filename for the converged solution, which should be used as restart checkpoint in the evolution code.
 `solver_filename` is the filename prefixes output during the simulation. We recommend only writing these files during the development stage, as they tend to slow the performance of the code when these files are heavy.
 
-in asymptotically flat space set
 initial scale factor a0 = psi_reg**2
-* `psi_reg` initial value of the conformal factor.
+* `psi_reg` initial homogeneous value of the conformal factor.
 * `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via K = `sign_of_K` sqrt(K^2).
 
 * `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
