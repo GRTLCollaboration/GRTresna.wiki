@@ -15,14 +15,10 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 
 in asymptotically flat space set
 initial scale factor a0 = psi_reg**2
-`psi_reg` = 1.0
-positive K means collapsing, negative expanding
-`sign_of_K` = 1
+* `psi_reg` initial value of the conformal factor.
+* `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via K = `sign_of_K` sqrt(K^2).
 
-
-choose the solver method
-non-compact source 0, compact source 1
-`method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
+* `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 
 for fully reflective or periodic, you might need to deactivate zero mode (only if solving for psi)
 `deactivate_zero_mode` = 0 (do we want to include this? Maybe no..)
