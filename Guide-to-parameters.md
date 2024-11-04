@@ -3,21 +3,15 @@ Although many of the parameters in the `params.txt` file are self explanatory an
 Note that a hash `#` denotes a comment and the rest of the line will not be read, so to activate a parameter this should be removed at the start of the line. Parameters that are unlikely to change are set to defaults, and the corresponding values are commented out in the `params.txt` file so they are easy to identify.
 
 ## Solver parameters
-
+* `psi_reg` initial homogeneous value of the conformal factor.
+* `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via K = `sign_of_K` sqrt(K^2).
+* `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 * `max_NL_iterations` sets the number of NL loop iterations.
 * `HamMom_tolerance` sets the required tolerance of the solver to exit the NL loop and write the solution in an hdf5 file.
-
-# I/O parameters
 `input_filename` is the filename where the readin data is stored Outputs/SourceData_chk000001.3d.hdf5 
 `output_path` = Outputs/ is the directory where the solver hdf5 files will be written to
 `output_filename = InitialConditionsFinal.3d.hdf5` is the filename for the converged solution, which should be used as restart checkpoint in the evolution code.
 `solver_filename` is the filename prefixes output during the simulation. We recommend only writing these files during the development stage, as they tend to slow the performance of the code when these files are heavy.
-
-initial scale factor a0 = psi_reg**2
-* `psi_reg` initial homogeneous value of the conformal factor.
-* `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via K = `sign_of_K` sqrt(K^2).
-
-* `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 
 Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
 * spatially-varying aCoef and bCoef are set in the example itself see SetLevelData.cpp, we expect alpha = 1 and beta = -1 (for pure laplacian, alpha = 0, beta=-1)
