@@ -19,9 +19,6 @@ initial scale factor a0 = psi_reg**2
 
 * `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 
-for fully reflective or periodic, you might need to deactivate zero mode (only if solving for psi)
-`deactivate_zero_mode` = 0 (do we want to include this? Maybe no..)
-
 Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
 * spatially-varying aCoef and bCoef are set in the example itself see SetLevelData.cpp, we expect alpha = 1 and beta = -1 (for pure laplacian, alpha = 0, beta=-1)
 `alpha` = 1.0
