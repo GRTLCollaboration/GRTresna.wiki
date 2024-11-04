@@ -11,12 +11,13 @@ see SetLevelData.cpp, we expect alpha = 1 and beta = -1
 `beta`  = -1.0
 
 * Setup multigrid params
-* `numMGsmooth` = 4 # number of GSRB smooths before and after MG coarsening
 * `max_NL_iterations` = 100 #non linear outside loop iterations
 * `tolerance`  = 5.0e-7  #solver tolerance for declaring convergence
 * `hang`       = 1.0e-11  #solver tolerance for deciding when we're hung
 
 
+Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
+* `numMGsmooth` = 4 # number of GSRB smooths before and after MG coarsening
 * (not used?) preCondSolverDepth = 1
 * `num_mg`     = 1
 * `numMGIterations` = 4 #this is the number of MG v-cycles in the preconditioner
@@ -27,8 +28,9 @@ coefficient_average_type = harmonic
 
 # Read from hdf5 file?
 `input_filename` = Outputs/SourceData_chk000001.3d.hdf5
-`output_path` = Outputs/
-`output_filename` = InitialConditionsFinal.3d.hdf5
+`output_path` = Outputs/ is the directory where the solver hdf5 files will be written to
+`output_filename` = InitialConditionsFinal.3d.hdf5 is the filename for the converged solution, which should be used as restart checkpoint in the evolution code.
+`solver_filename` = is the filename prefixes output during the simulation. We recommend only writing these files during the development stage, as they tend to slow the performance of the code when these files are heavy.
 
 in asymptotically flat space set
 initial scale factor a0 = psi_reg**2
