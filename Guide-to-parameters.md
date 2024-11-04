@@ -22,9 +22,8 @@ Some other parameters related to the linear multigrid solver are defaulted as we
 * `num_mg`     = 1
 * `numMGIterations` sets the number of MG v-cycles in the preconditioner
 * `max_iterations` sets the maximum number of iterations of the linear solver
-how to average face-centered coefficients to coarser multigrid levels
-coefficient_average_type = arithmetic
-coefficient_average_type = harmonic
+* `tolerance` is the linear solver tolerance for declaring convergence. It is defaulted to `5.0e-7`.
+* `coefficient_average_type` specifies how to average face-centered coefficients to coarser multigrid levels. It can be arithmetic or harmonic. It is currently defaulted to arithmetic
 
 # I/O parameters
 `input_filename` is the filename where the readin data is stored Outputs/SourceData_chk000001.3d.hdf5 
