@@ -4,26 +4,8 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 
 ## Solver parameters
 
-* spatiall* y-varying aCoef and bCoef are set in the example itself
-see SetLevelData.cpp, we expect alpha = 1 and beta = -1
-(for pure laplacian, alpha = 0, beta=-1)
-`alpha` = 1.0
-`beta`  = -1.0
-
-* Setup multigrid params
 * `max_NL_iterations` sets the number of NL loop iterations.
 * `HamMom_tolerance` sets the required tolerance of the solver to exit the NL loop and write the solution in an hdf5 file.
-
-
-Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
-* `numMGsmooth` sets the number of GSRB smooths before and after MG coarsening
-* (not used?) preCondSolverDepth = 1
-* `num_mg`     = 1
-* `numMGIterations` sets the number of MG v-cycles in the preconditioner
-* `max_iterations` sets the maximum number of iterations of the linear solver
-* `tolerance` is the linear solver tolerance for declaring convergence. It is defaulted to `5.0e-7`.
-* `hang` sets the solver tolerance for deciding when we are hung. It is defaulted to `1.0e-11`. 
-* `coefficient_average_type` specifies how to average face-centered coefficients to coarser multigrid levels. It can be arithmetic or harmonic. It is currently defaulted to arithmetic
 
 # I/O parameters
 `input_filename` is the filename where the readin data is stored Outputs/SourceData_chk000001.3d.hdf5 
@@ -40,10 +22,24 @@ positive K means collapsing, negative expanding
 
 choose the solver method
 non-compact source 0, compact source 1
-`method_compact` = 1
+`method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 
 for fully reflective or periodic, you might need to deactivate zero mode (only if solving for psi)
 `deactivate_zero_mode` = 0 (do we want to include this? Maybe no..)
+
+Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
+* spatially-varying aCoef and bCoef are set in the example itself see SetLevelData.cpp, we expect alpha = 1 and beta = -1 (for pure laplacian, alpha = 0, beta=-1)
+`alpha` = 1.0
+`beta`  = -1.0
+* `numMGsmooth` sets the number of GSRB smooths before and after MG coarsening
+* (not used?) preCondSolverDepth = 1
+* `num_mg`     = 1
+* `numMGIterations` sets the number of MG v-cycles in the preconditioner
+* `max_iterations` sets the maximum number of iterations of the linear solver
+* `tolerance` is the linear solver tolerance for declaring convergence. It is defaulted to `5.0e-7`.
+* `hang` sets the solver tolerance for deciding when we are hung. It is defaulted to `1.0e-11`. 
+* `coefficient_average_type` specifies how to average face-centered coefficients to coarser multigrid levels. It can be arithmetic or harmonic. It is currently defaulted to arithmetic
+
 
 For the other parameters, we refer to the GRChombo wiki, which describes those [params.txt](https://github.com/GRChombo/GRChombo/blob/main/Examples/BinaryBH/params.txt) in the current BinaryBH example.
 
