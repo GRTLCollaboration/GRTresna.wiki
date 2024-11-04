@@ -11,7 +11,8 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 * `input_filename` is the filename where the readin data is stored Outputs/SourceData_chk000001.3d.hdf5 
 * `output_path` = Outputs/ is the directory where the solver hdf5 files will be written to
 * `output_filename = InitialConditionsFinal.3d.hdf5` is the filename for the converged solution, which should be used as restart checkpoint in the evolution code.
-* `solver_filename` is the filename prefixes output during the simulation. We recommend only writing these files during the development stage, as they tend to slow down the performance of the code when many heavy files are written.
+* `NL_output` can be chosen to be 1 or 0 depending whether we want hdf5 files to be written during the NL iteration loop. We recommend only writing these files during the development stage, as they tend to slow down the performance of the code when many heavy files are written.
+* `NL_filename` is the filename prefixes of the NL iteration outputs.
 
 Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
 * spatially-varying aCoef and bCoef are set in the example itself see SetLevelData.cpp, we expect alpha = 1 and beta = -1 (for pure laplacian, alpha = 0, beta=-1)
