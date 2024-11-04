@@ -50,7 +50,6 @@ For the other parameters, we refer to the GRChombo wiki, which describes those [
 
 ## Filesystem parameters
    * `verbosity` can be set to 0, 1, 2,... . Generally, the higher it is set, the more information is output to the `pout` file from each MPI rank (or just `stdout` if running in serial). GRChombo currently does not do anything different above 2 but the underlying Chombo library may output more up to 5.
-   * `chk_prefix` and `plot_prefix` are the directory and filename prefixes for the checkpoint and plot hdf5 files respectively, which will be output during the simulation.   **Reword**
    * Each checkpoint/plot filename prefix will be appended with a 6 digit number corresponding to the time step on the coarsest level, the number of spatial dimensions (which should be 3 for these examples) and the hdf5 file extension. For example if the prefix is set to `BinaryBH_`, then a checkpoint file from the 10th coarse time step will have name `BinaryBH_000010.3d.hdf5`. **Reword**
    * If a directory is not explicitly specified, then files will be output to the directory in which the binary has been executed. The can be overwritten but providing a base directory in `output_path`, which needs to exist at runtime. Generally, when running on a cluster, you'll want to change it to some local scratch storage or a space with fast I/O. Refer to your cluster documentation/administrator for help with this. 
    * Note that Unix style relative paths, for example `../filename-prefix`, will probably not work and you should use absolute paths.
