@@ -11,9 +11,8 @@ see SetLevelData.cpp, we expect alpha = 1 and beta = -1
 `beta`  = -1.0
 
 * Setup multigrid params
-* `max_NL_iterations` sets the number of non linear outside loop iterations
-* `tolerance`  = 5.0e-7  #solver tolerance for declaring convergence
-* `hang`       = 1.0e-11  #solver tolerance for deciding when we're hung
+* `max_NL_iterations` sets the number of NL loop iterations.
+* `HamMom_tolerance` sets the required tolerance of the solver to exit the NL loop and write the solution in an hdf5 file.
 
 
 Some other parameters related to the linear multigrid solver are defaulted as we expect the user will not need to change them in standard scenarios:
@@ -23,6 +22,7 @@ Some other parameters related to the linear multigrid solver are defaulted as we
 * `numMGIterations` sets the number of MG v-cycles in the preconditioner
 * `max_iterations` sets the maximum number of iterations of the linear solver
 * `tolerance` is the linear solver tolerance for declaring convergence. It is defaulted to `5.0e-7`.
+* `hang` sets the solver tolerance for deciding when we are hung. It is defaulted to `1.0e-11`. 
 * `coefficient_average_type` specifies how to average face-centered coefficients to coarser multigrid levels. It can be arithmetic or harmonic. It is currently defaulted to arithmetic
 
 # I/O parameters
