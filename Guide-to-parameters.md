@@ -4,7 +4,7 @@ Note that a hash `#` denotes a comment and the rest of the line will not be read
 
 ## Solver parameters
 * `psi_reg` initial homogeneous value of the conformal factor.
-* `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via $K = \texttt{sign\_of\_K} sqrt(K^2)$.
+* `sign_of_K` specifies whether the spacetime is initially expanding (`sign_of_K = -1`) or collapsing (`sign_of_K = +1`) via $K = \mathtt{sign\textunderscore of\textunderscore K} \sqrt{K^2}$.
 * `method_compact` chooses the decomposition of the vector Laplacian. Set it to `0` for non-compact sources (e.g. cosmological spacetime) and `1` for compact source (e.g. asymptotically flat). See Appendix A.2 in the [CTTK paper](https://arxiv.org/abs/2207.03125).
 * `max_NL_iterations` sets the number of NL loop iterations.
 * `HamMom_tolerance` sets the required tolerance of the solver to exit the NL loop and write the solution in an hdf5 file.
