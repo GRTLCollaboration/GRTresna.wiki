@@ -27,6 +27,8 @@ Some other parameters related to the linear multigrid solver are defaulted as we
 * `hang` sets the solver tolerance for deciding when we are hung. It is defaulted to `1.0e-11`. 
 * `coefficient_average_type` specifies how to average face-centered coefficients to coarser multigrid levels. It can be arithmetic or harmonic. It is currently defaulted to arithmetic
 
+* **Include "max constraint violation" parameter to stop NL iterations once percentage constraint error is sufficiently small**
+* **Include checkpoint verbosity parameter to reduce/stop checkpoint output**
 
 For the other parameters, we refer to the GRChombo wiki, which describes those [params.txt](https://github.com/GRChombo/GRChombo/blob/main/Examples/BinaryBH/params.txt) in the current BinaryBH example.
 
@@ -38,7 +40,7 @@ For the other parameters, we refer to the GRChombo wiki, which describes those [
    * During the simulation each MPI process outputs data on what it is doing in 'pout.*' files. Setting `print_progress_only_to_rank_0` to 1 is usually a sensible thing to do as a lot of the output is duplicated between processors. Note that since each processor acts on a different part of the grid, different processors may encounter different issues - e.g. in detecting Nans - so you should check all pout files if your job stops suddenly (a useful command is `grep -r 'Nan' pout/`). This command just stops the output of data which indicates the current speed and time step on each level, which in general is redundant between processes.
 
 ## Grid parameters
-* The three-valued parameter `N` gives the number of cells on the coarsest level along each dimension. Note that this needs to be a multiple of the `block_factor` (minimum box size). For general 3-dimensional problems, you'll probably want to set them to the same value but for problems that are essentially 2 or 1-dimensional dynamically, you can set different values appropriately. **Reword**
+* The three-valued parameter `N` gives the number of cells on the coarsest level along each dimension. Note that this needs to be a multiple of the `block_factor` (minimum box size). For general 3-dimensional problems, you'll probably want to set them to the same value but for problems that are essentially 2 or 1-dimensional dynamically, you can set different values appropriately. 
 * `L` is the coordinate length of the longest side of the grid. The spatial step size `dx` on the coarsest level is `L`/`Nmax` where `Nmax` is the maximum of `N`. Note that `dx` is the same along each dimension, even if the N values differ.
 
 
@@ -51,7 +53,7 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
 * You may want to set `max_grid_size` and `block_factor` to the same value (e.g. 16) so that you know exactly how large each box is going to be. This will make it easier to optimise [[ load balancing | https://github.com/GRChombo/GRChombo/wiki/Performance-optimisation#load-balancing ]].
 * `tag_buffer_size` is the number of additional cells that are added to tagged regions to smooth them out, and defaults to 3. 
 * `grid_buffer_size` controls the number of cells between the boundaries of the AMR grids at different resolutions. It defaults to 8. This can be set higher to "space out" the grid hierarchy more - it will tend to increase the size of coarser levels to achieve this, rather than reducing the size of finer ones. 
-** which one of the above is buffer_size in params? Has no default value so must be set **
+**which one of the above is buffer_size in params? Has no default value so must be set**
 * `fill_ratio` is the minimum proportion of cells in a box that need to be tagged for regridding to occur.
 * `num_ghosts` is the number of ghost cells in each direction for each level. Three are required to enable the 6th order spatial derivatives used for Kreiss Oliger and the 4th order finite difference stencils. (If 6th order stencils are selected it should default to 4 automatically.)
 * `center` should default to the centre of the grid, taking into account any symmetries, but can be overwritten.
