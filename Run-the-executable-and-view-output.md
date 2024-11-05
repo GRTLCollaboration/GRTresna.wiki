@@ -1,4 +1,4 @@
-Go to one of the subdirectories of the Example folders, for example, ``EXAMPLE'' and type:
+Go to one of the subdirectories of the Example folders, for example, `/PeriodicScalarField` and type:
 
     make all
 
