@@ -62,6 +62,7 @@ For more information on GRChombo's implementation of the Berger-Rigoutsos AMR al
 ## Boundary Conditions parameters
 * `isPeriodic` is a vector of boolean values corresponding to whether the grid boundaries along each dimension are periodic or not. If one wants to have periodic boundary conditions it should be set to 1 1 1. However, CTTK also has extrapolating boundary and reflective conditions in which case isPeriodic should be be 0 0 0 and the precise condition must be chosen by using the additional parameters below.
 * `hi_boundary` and `lo_boundary` are two 3d vectors that each component carries information about the boundary conditions of the coordinate at the high and low part of the simulation box. They should be set to 0 for extrapolating and 1 for reflective. For example, if one wanted to have reflective boundary condition for the lower boundaries and extrapolating for the upper, the vectors should be set to `lo_boundary = 1 1 1` and `hi_boundary = 0 0 0`.
+* `extrapolation_order` sets the order of the extrapolation used to fill ghost cells of the relevant variables (e.g. K and Aij). Can be set to 0 or 1, the latter normally being used (i.e. linear extrapolation) 
 
 
 * `G_Newton` is the Gravitational Constant, $G$, in geometric units. The default is 1.0, but if you have a field with a very small energy density, you may wish to keep the field values of order 1 and absorb the smallness into $G$.
