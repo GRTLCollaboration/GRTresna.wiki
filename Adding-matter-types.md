@@ -11,3 +11,7 @@ The `read_param` function simply reads parameters in the `params.txt` file to th
 
 After these changes are made, make a copy of these two files in the same folder, and rename them to describe your matter type. Make sure to also change the header guards (if the scalar field matter type is no longer needed, deleting them might reduce compiling errors). 
 
+## Main file
+
+
+
