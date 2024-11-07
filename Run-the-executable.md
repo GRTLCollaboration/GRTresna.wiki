@@ -38,6 +38,7 @@ More information on load balancing is given in the section on [performance optim
 
 ***
 
+Move interactive session to tips and tricks
 
 Interactive sessions... visit... basic instructions on running an existing example with existing params.
 
