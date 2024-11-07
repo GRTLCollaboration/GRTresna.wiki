@@ -20,6 +20,12 @@ The functions in the `solver_main.cpp` located in the root directory are templat
 ## Variable definitions
 In `Variables/MultigridUserVariables.hpp`, edit the matter variables in the second `enum` curly brackets. You can add as many as needed. Make sure to leave the `= NUM_METHOD_VARS` intact in the first line. This defines the grid variable names, so make sure that those used in the stress-energy tensor calculations are included here. Then, under the namespace `MultigridUserVariables`, add the strings that define how these variables are called in the hdf5 output files. Under `vars_parity`, define the parity of these new variables according to whether they are scalars or tensor components. This is necessary especially if you take advantage of the symmetry of your problem to simulate only parts of the domain.
 
-Finally, variables for the final output data for GRChombo needs to be defined. 
+Variables for the final output data for GRChombo need to be defined. You can do this in `Variables/GRChomboUserVariables.hpp`. If you want the final output hdf5 file to be used as a GRChombo checkpoint file without further processing, you need to define the variable names the same way you define them in your time evolution code. These variables will probably describe the same matter variables as those defined in `Variables/MultigridUserVariables.hpp`. Technically you can give them the same names, but we recommend giving them slightly different names to avoid confusion.
+
+Finally, go to `tools/WriteOutput.H`, and modify the `set_output_data` function to transfer the values to the GRChombo variables.
+
+## Additional constraints
+You might need to solve additional constraint equations related to your new matter variables. Depending on your need, you might wish to solve it algebraically or numerically. Both can be achieved with modifying the CTTK method in `Methods/CTTK.impl.hpp`.
+
 
 
