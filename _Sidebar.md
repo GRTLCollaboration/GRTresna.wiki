@@ -14,17 +14,18 @@
 
   -  [[Compiling GRTresna]]
 
-  -  [[Run the executable and view output - AREEF | Run the executable and view output]]
+  -  [[Run the executable - AREEF | Run the executable]]
 
-[[Running the examples - AREEF | Running the examples]]
+  -  [[Visualising outputs - AREEF | Visualising outputs]] 
+
+[[Making your own examples - AREEF | Making your own examples]]
 
   -  [[Guide to parameters - JOSU | Guide to parameters]]
 
-  -  [[Running examples - AREEF | Running examples]] 
+  -  [[Modifying the examples - AREEF | Modifying the examples]] 
 
   -  [[Convergence testing - JOSU/MATT | Convergence testing ]] 
 
-  -  [[Visualising outputs - AREEF | Visualising outputs]] 
 
 [[Modifying GRTresna | Modifying GRTresna]]
 
