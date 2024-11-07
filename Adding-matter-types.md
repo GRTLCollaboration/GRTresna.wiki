@@ -13,5 +13,8 @@ After these changes are made, make a copy of these two files in the same folder,
 
 ## Main file
 
+The functions in the `solver_main.cpp` located in the root directory are templated over the matter class. Replace all mentions of "ScalarField" with the name of your new matter in this file.
+
+## Variable definitions
 
 
