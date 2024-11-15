@@ -1,10 +1,10 @@
-Go to one of the subdirectories of the Example folders, for example, `/PeriodicScalarField` and type:
+Go to one of the subdirectories of the Example folders, for example, `/KerrBHScalarField` and type:
 
     make all
 
 Assuming this compiles with no errors, an executable will have been produced with a name which depends on your compiler options but will look something like:
 
-    solver_main3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex
+    Main_KerrScalar3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex
 
 Normally you will not want to output the resulting hdf5 files to your home directory (where you would normally store the code), so you should amend the following lines in the params.txt file to give the (full, not relative) path to your data directory, where large output files are stored, e.g.
 
@@ -17,7 +17,7 @@ The solver will output the final initial conditions as a hdf5 checkpoint file. Y
 
 The executable can be run in parallel (e.g. on 4 processors) using a command like
 
-    mpirun -np 4 ./solver_main3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex params.txt
+    mpirun -np 4 ./Main_KerrScalar3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex params.txt
 
 However, usually on a cluster you are required to submit a batch job, so that the simulation is queued and run on the compute nodes. So you would write a jobscript and submit that to the queue. There should be examples for MPI and hybrid OpenMP/MPI jobs in your cluster documentation. Note that you may also need to reload the module files within the jobscript, depending on how your cluster works. Some examples for systems we use can be found [here](https://github.com/GRChombo/GRChombo/wiki/Jobscript-tips-and-examples). The number of cores you need will depend on the job and the memory per core on your cluster. If you run out of memory, you may want to switch to using several OpenMP threads per task, rather than running a pure MPI job. You submit the job with a command which depends on the scheduler, again for example for the slurm scheduler it is:
 
