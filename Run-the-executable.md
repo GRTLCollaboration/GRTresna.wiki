@@ -23,7 +23,7 @@ However, usually on a cluster you are required to submit a batch job, so that th
 
     sbatch jobscript.txt
 
-This should produce a lot of hdf5 files for each step of the solver named like `vcPoissonOut.3d_00000.hdf5`. If the solver runs successfully, it will produce a final checkpoint file called `InitialConditionsFinal.3d.hdf5`. These hdf5 files can be viewed to check what has been simulated (see [[Visualising outputs|Visualising outputs]]). The solver also outputs `constraint_error.txt` which contains the constraints error for each step.
+This should produce a lot of hdf5 files with names like `vcPoissonOut.3d_00000.hdf5`, each file corresponds to each solver's step. If the solver runs successfully, it will produce a final file called `InitialConditionsFinal.3d.hdf5` which could be used as a checkpoint file to start the evolution code e.g. `GRChombo`. These hdf5 files can be viewed to check what has been simulated (see [[Visualising outputs|Visualising outputs]]). The solver also outputs `constraint_error.txt` which contains the constraints error for each step.
 
 Note that your job will output files like pout.0 for each processor. Looking at these files during the run allows you to see what is going on while the solver is running. More output can be produced by setting
 
