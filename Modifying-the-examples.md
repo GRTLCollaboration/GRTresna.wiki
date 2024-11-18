@@ -27,3 +27,5 @@ The `make all` command should have created an executable called something like:
 Before executing this binary, the file parameters `output_path` and `pout_path` should be set as the full paths to wherever you would like their respective outputs.
 
 The executable can then be run locally or submitted via a batch script on a remote cluster. Examples of how to do this are given in [Running Examples - GRChombo Wiki](https://github.com/GRChombo/GRChombo/wiki/Running-examples).
+
+Once your own version of the example runs without error, you can do a convergence test to see if the result initial condition data is converged. To do so, simply follow the instructions given in [[Convergence testing | Convergence testing]].
