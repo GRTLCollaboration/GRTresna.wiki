@@ -1,5 +1,3 @@
-AREEF -> Changing params file/ matter profile/ potential
-
 In this part, we will play with the existing examples by modifying them a bit. For instance, we will choose `KerrBHScalarField` to be modified.
 
 ## Modifying existing examples
