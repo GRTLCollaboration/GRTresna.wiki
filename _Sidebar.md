@@ -31,7 +31,7 @@
 
   -  [[Structure of the code | Structure of the code]]
 
-  -  [[Adding matter types - ZIPENG | Adding matter types]]
+  -  [[Matter types - ZIPENG | Matter types]]
 
   -  [[Solver methods | Solver methods]]
 
