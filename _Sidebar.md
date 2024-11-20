@@ -33,7 +33,7 @@
 
   -  [[Adding matter types - ZIPENG | Adding matter types]]
 
-  -  [[Adding solver method]]
+  -  [[Solver methods | Adding solver method]]
 
   -  [[Adding analytic background solutions]]
 
