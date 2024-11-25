@@ -21,3 +21,7 @@ The methods themselves are coded in in the `Source/Method` folder (e.g., `CTTK.i
 In order to introduce a new method, the corresponding files should be added into the `Source/Method` folder (e.g. `MyNewMethod.impl.hpp`, `MyNewMethod.hpp`). In addition, the option has to be added to `solver_main.cpp` and the `GNUMakefile`, following the code for the existing examples (e.g., introduce `USE_MYNEWMETHOD`). 
 
 If new variables are added, they will need to be introduced in the rest of the code (for example, in `MultigridUserVariables.hpp` and `BoundaryConditions.cpp`), but the solver can solve any number of equations, provided that the RHS, aCoef and bCoef are defined for all the variables to be solved.  
+
+**Note on linearisation**
+
+Any equation given to the solver has to be linearised, if not already linear. For example, in the **Hybrid CTTK** method, the equation for $\psi$ is linearised, but the equations for V1, V2 and V3 are already linear, so they are implemented as such (see the [CTTK article](https://arxiv.org/pdf/2207.03125)). The linearisation will affect how the variables are updated after each solver round, since for a linearised equation what is actually being solved is the change in the variable, e.g. $\delta \psi$ (the update is done in the function `update_psi0` in `Core/Grids.cpp`). 
