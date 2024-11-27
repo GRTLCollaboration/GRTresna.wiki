@@ -37,3 +37,5 @@ More information on load balancing is given in the section on [performance optim
 
 
 ***
+
+Once the KerrBHScalarField example runs successfully, the output file `InitialConditionsFinal.3d.hdf5` can then be evolved by using evolution code, e.g., [GRChombo](https://github.com/GRTLCollaboration/GRChombo) (have a look at `KerrBH` example). This can also be done for `PeriodicScalarField` and `Cosmo` example in `GRChombo`.
