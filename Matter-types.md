@@ -1,7 +1,8 @@
 
-Currently, this solver is written in a way that assumes that you are using the scalar field as the only matter type. Modifying the code so that you can use another matter type (e.g. vector field or fluid) requires changing many of the source files. It is doable, however, especially if the CTTK or Hybrid-CTTK method is the preferred scheme for solving the constraint equations. The steps for switching to another matter type are outlined below.
+This solver, as is, only implements a real-valued scalar field. However, it is written in a way that modularizes the matter type. It is straightforward to switch to another type of matter and the steps below can be followed to achieve this.
 
-Note that changes have to be done outside of the `Examples` folder, so it is recommended to start from a fresh copy of `InitialConditionSolver_public`. 
+
+We start with codes that have to be changed outside of the `Examples` folder.
 
 ## Matter class
 The scalar field description is located at `ScalarField.hpp` and `ScalarField.cpp` in `Source/Matter`. 
