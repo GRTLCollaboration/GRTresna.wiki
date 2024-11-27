@@ -5,8 +5,9 @@ This solver, as is, only implements a real-valued scalar field. However, it is w
 We start with codes that have to be changed outside of the `Examples` folder.
 
 ## Matter class
-The scalar field description is located at `ScalarField.hpp` and `ScalarField.cpp` in `Source/Matter`. 
-The three main functions inside `ScalarField.cpp` are `read_params`, `initialise_matter_vars`, and `compute_emtensor`. 
+The scalar field description is located at `ScalarField.hpp`, `ScalarField.cpp`, and `ScalarFieldUserVariables.hpp` in `Source/Matter`. We start by copy-and-pasting these three files. Rename them to describe the new matter type, and don't forget to change the header guards.
+
+Let's first take a look at the contents of `ScalarField.cpp`. The three main functions inside `ScalarField.cpp` are `read_params`, `initialise_matter_vars`, and `compute_emtensor`. 
 
 The `read_param` function simply reads parameters in the `params.txt` file to the `params_t` struct defined in `ScalarField.hpp`. Modify `read_params` and `params_t` to suit your new matter type's need for parameter read-ins. The `initialise_matter_vars` initialises the matter variables. The functions that describe these initial distributions can be written in the `MyMatterFunctions.cpp` in the `Example` folder. Note that these functions need to be declared in `ScalarField.hpp`. The `compute_emtensor` function is the place to calculate the 3+1 decomposed stress-energy tensor `rho` and `Si` based on variables of your new matter type. Note that if you need the metric variables to calculate these stree-energy tensor components, the `psi_0` calculation in `ScalarField.cpp` can be used to get the conformal factor of the metric. If derivatives are needed, you can use `get_d1` in `DerivativeOperators` to take derivatives of grid variables. See the original `ScalarField.cpp` for examples. Additionally, you need to mention the "names" of the matter variables. We will define these names at a later step.
 
