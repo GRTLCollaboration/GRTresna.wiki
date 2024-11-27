@@ -1,5 +1,5 @@
 
-This solver, as is, only implements a real-valued scalar field. However, it is written in a way that modularizes the matter type. It is straightforward to switch to another type of matter and the steps below can be followed to achieve this.
+This solver, as is, only implements a real-valued scalar field. However, it is written in a way that modularises the type of matter, and it is straightforward to switch to another type. The steps below can be followed to achieve this.
 
 
 We start with codes that have to be changed outside of the `Examples` folder.
