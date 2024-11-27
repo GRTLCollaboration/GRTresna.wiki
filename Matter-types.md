@@ -15,23 +15,19 @@ Finally, we modify `ScalarField.cpp`.  there are two functions inside `ScalarFie
 
 
 ## GRChombo outputs
-Variables for the final output data for GRChombo need to be defined. You can do this in `Source/Variables/GRChomboUserVariables.hpp`. If you want the final output hdf5 file to be used as a GRChombo checkpoint file without further processing, you need to define the variable names the same way you define them in your time evolution code. These variables will probably describe the same matter variables as those defined in `Source/Matter/ScalarFieldUserVariables.hpp` (replace "ScalarField" with the name of the new matter type here). TYou can give them the same names since they live in different namespaces.
+Variables for the final output data for GRChombo need to be defined. You can do this in `Source/Variables/GRChomboUserVariables.hpp`. If you want the final output hdf5 file to be used as a GRChombo checkpoint file without further processing, you need to define the variable names the same way you define them in your time evolution code. These variables will probably describe the same matter variables as those defined in `Source/Matter/ScalarFieldUserVariables.hpp` (replace "ScalarField" with the name of the new matter type here). You can give them the same names since they live in different namespaces.
 
 To populate these output variables, go to `Source/Tools/WriteOutput.H`, and modify the `set_output_data` function to transfer the values to the GRChombo variables.
 
-## Main file
+## Example Construction
+We are ready to copy-and-paste one of the folders under `Examples`. 
 
-The functions in the `solver_main.cpp` located in the root directory are templated over the matter class. Replace all mentions of "ScalarField" with the name of your new matter in this file.
+The class instantiations in the main file located inside the examples are templated over the matter class. Replace all mentions of "ScalarField" with the name of your new matter in this file. The `MatterParams.hpp` is the place to define some constants that can be read off from the parameter files. Inside `MultigridUserVariables.hpp`, you only need to replace the name of the "ScalarFieldUserVariables.hpp" with the corresponding file name of the new matter type. In `MyMatterFunctions.hpp` you define the actual functions used to construct the initial matter variables.
 
-## Variable definitions
-In `Variables/MultigridUserVariables.hpp`, 
+If everything is written correctly, your new matter type is fully implemented and ready to run.
 
-
-
-Finally, go to `tools/WriteOutput.H`, and modify the `set_output_data` function to transfer the values to the GRChombo variables.
-
-## Additional constraints
-You might need to solve additional constraint equations related to your new matter variables. Depending on your need, you might wish to solve it algebraically or numerically. Both can be achieved with modifying the CTTK method in `Methods/CTTK.impl.hpp`.
+## Additional modifications
+You might need to solve additional constraint equations related to your new matter variables. Depending on your need, you might wish to solve it algebraically or numerically. Both can be achieved by modifying the CTTK method in `Source/Methods/CTTK.impl.hpp`. New diagnostic variables can be defined in `Source/Variables/DiagnosticVariables.hpp`. Implementation of these variables can be done in `Source/Core/Diagnostics.hpp` and `Source/Core/Diagnostics.impl.hpp`.
 
 
 
