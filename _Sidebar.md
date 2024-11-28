@@ -14,24 +14,24 @@
 
   -  [[Compiling GRTresna]]
 
-  -  [[Run the executable - AREEF | Run the executable]]
+  -  [[Run the executable | Run the executable]]
 
-  -  [[Visualising outputs - AREEF | Visualising outputs]] 
+  -  [[Visualising outputs | Visualising outputs]] 
 
-[[Making your own examples - AREEF | Making your own examples]]
+[[Making your own examples | Making your own examples]]
 
-  -  [[Guide to parameters - JOSU | Guide to parameters]]
+  -  [[Guide to parameters | Guide to parameters]]
 
-  -  [[Modifying the examples - AREEF | Modifying the examples]] 
+  -  [[Modifying the examples | Modifying the examples]] 
 
-  -  [[Convergence testing - JOSU/MATT | Convergence testing ]] 
+  -  [[Convergence testing | Convergence testing ]] 
 
 
 [[Structure of GRTresna | Structure of GRTresna]]
 
-  -  [[Structure of the code | Structure of the code]]
+  -  [[Overview of the code | Structure of the code]]
 
-  -  [[Matter types - ZIPENG | Matter types]]
+  -  [[Matter types | Matter types]]
 
   -  [[Solver methods | Solver methods]]
 
