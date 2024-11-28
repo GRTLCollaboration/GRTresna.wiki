@@ -14,7 +14,7 @@
 
   -  [[Compiling GRTresna]]
 
-  -  [[Run the examples | Run the executable]]
+  -  [[Running the examples | Running the examples]]
 
   -  [[Visualising outputs | Visualising outputs]] 
 
