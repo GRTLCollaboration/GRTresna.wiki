@@ -6,7 +6,7 @@ Particular features of GRTresna can be found in the following sections.
 
 - [[Matter types | Matter types]] 
 
-- [[Solver method | Solver method]]
+- [[Solver methods | Solver methods]]
 
 - [[Analytic background solutions | Analytic background solutions]]
 
