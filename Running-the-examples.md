@@ -6,7 +6,7 @@ Assuming this compiles with no errors, an executable will have been produced wit
 
     Main_KerrScalar3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex
 
-Normally you will not want to output the resulting hdf5 files to your home directory (where you would normally store the code), so you should amend the following lines in the params.txt file to give the (full, not relative) path to your data directory, where large output files are stored, e.g.
+Normally you will not want to output the resulting hdf5 files to your home directory (where you would normally store the code), so you should amend the following lines in the `params.txt` file to give the (full, not relative) path to your data directory, where large output files are stored, e.g.
 
     output_path = /path/to/your/directory/Outputs/
     pout_path = /path/to/your/directory/pout/
