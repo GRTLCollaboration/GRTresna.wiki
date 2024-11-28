@@ -23,19 +23,14 @@ However, usually on a cluster you are required to submit a batch job, so that th
 
     sbatch jobscript.txt
 
-This should produce a lot of hdf5 files with names like `vcPoissonOut.3d_00000.hdf5`, each file corresponds to each solver's step. If the solver runs successfully, it will produce a final file called `InitialConditionsFinal.3d.hdf5` which could be used as a checkpoint file to start the evolution code e.g. `GRChombo`. These hdf5 files can be viewed to check what has been simulated (see [[Visualising outputs|Visualising outputs]]). The solver also outputs `constraint_error.txt` which contains the constraints error for each step.
+This should produce a lot of hdf5 files with names like `vcPoissonOut.3d_00000.hdf5`. Each file corresponds to each solver's step and allows you to see the quantities used by the solver, and the ADM variables (see [[Visualising outputs|Visualising outputs]]). These can be useful where you have problems with convergence but in general you may wish to turn them off as they create a lot of data output. If the solver runs successfully, it will produce a final file called `InitialConditionsFinal.3d.hdf5`. This contains all the outputs using the variable conventions and formatting of the checkpoint files of the NR evolution code [GRChombo](https://github.com/GRTLCollaboration/GRChombo). These hdf5 files can be viewed to check what has been simulated (see [[Visualising outputs|Visualising outputs]]). The solver also outputs `constraint_error.txt` which contains a measure of the constraints error for each step. This should decrease over the course of the non linear iteration steps, but note that it is a necessary but not sufficient condition for you to trust your output. See [[Convergence testing|Convergence testing]] for more details on how to validate your results, which is an essential step.
 
-Note that your job will output files like pout.0 for each processor. Looking at these files during the run allows you to see what is going on while the solver is running. More output can be produced by setting
+Your job will also output files called `pout.*` for each processor. Looking at these files during the run allows you to see what is going on while the solver is running. More output can be produced by setting
 
     verbose = 1
 
-in the params.txt file. These files will also tell you how many boxes are being processed by each processor - for good load balancing and to avoid using more processors than you need, ideally all the processors should have one (or several) boxes each, and there should be at least one per processor. 
+in `params.txt`. These files will also tell you how many boxes are being processed by each processor - for good load balancing and to avoid using more processors than you need, ideally all the processors should have one (or several) boxes each, and there should be at least one per processor. 
 
 **Note that Chombo does not adjust the box sizes automatically based on the number of processes you choose so you almost certainly need to adjust them for your specific application and job configuration to avoid wasting resources and/or achieve good speeds.** 
 
 More information on load balancing is given in the section on [performance optimisation](https://github.com/GRChombo/GRChombo/wiki/Performance-optimisation) in the main GRChombo wiki. This is highly recommended reading.
-
-
-***
-
-Once the KerrBHScalarField example runs successfully, the output file `InitialConditionsFinal.3d.hdf5` can then be evolved by using evolution code, e.g., [GRChombo](https://github.com/GRTLCollaboration/GRChombo) (have a look at `KerrBH` example). This can also be done for `PeriodicScalarField` and `Cosmo` example in `GRChombo`.
