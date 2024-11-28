@@ -37,7 +37,7 @@
 
   -  [[Solver methods | Solver methods]]
 
-  -  [[Adding analytic background solutions]]
+  -  [[Analytic background solutions| Analytic background solutions]]
 
 [[Contributing to GRTresna]]
 
