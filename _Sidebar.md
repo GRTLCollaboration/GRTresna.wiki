@@ -29,7 +29,7 @@
 
 [[Structure of GRTresna | Structure of GRTresna]]
 
-  -  [[Overview of the code | Structure of the code]]
+  -  [[Overview of the code | Overview of the code]]
 
   -  [[Matter types | Matter types]]
 
@@ -43,6 +43,6 @@
 
   -  [[Updating the wiki]]
 
-  -  [[Coding conventions - SAM |Coding conventions]]
+  -  [[Coding conventions |Coding conventions]]
 
 [[Contact us]]
