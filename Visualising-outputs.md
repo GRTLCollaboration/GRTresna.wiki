@@ -1,7 +1,5 @@
 Chombo outputs checkpoint and plot files in hdf5 format. There are several options for viewing and processing such files, but we generally use VisIt, ParaView or yt.
 
-A useful pdf guide on this topic from the previous GRChombo training day can be found in [Useful resources](https://github.com/GRTLCollaboration/GRChombo/wiki/Useful-resources).
-
 As an example, we will handle the hdf5 output by using VisIt to _<u>Vis</u>ualise <u>It</u>_. For ParaView and yt users, please see the guide given [here](https://github.com/GRTLCollaboration/GRChombo/wiki/Visualising-outputs).
 
 ## Using Visit
