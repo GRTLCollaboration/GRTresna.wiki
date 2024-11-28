@@ -43,16 +43,10 @@ VisIt has a GUI interface, so it is (sort of) intuitive. Opening a file should a
 
 The most useful plots for our data are Pseudocolour plots, using the Operators->Slice operators to view a slice (adjust the intercept to the centre of the grid) and Operators->Elevate to make the plot 3D, but the things you can do with VisIt are pretty limitless.
 
-_**A sample Pseudocolour plot from the exercise with a slicing operator.**_
-(To be added)
+For example, here is a Pseudocolour plot, sliced through the middle of the y axis of the trace of the extrinsic curvature (K) from the `InitialConditionsFinal.3d.hdf5` file for the cosmology example in GRTresna:
 
+**ADD PLOT HERE**
 
-There are VisIt tutorials which will help to discover all the functionality, see for example the ATPESC 2016 workshop which also has a youtube video:
-
-http://www.visitusers.org/index.php?title=Short_Tutorial
+There are VisIt tutorials which will help to discover all the functionality, see for example the ATPESC 2016 workshop which also has a YouTube video [here](http://www.visitusers.org/index.php?title=Short_Tutorial).
 
 See our tips for making good visualisations in [Visualisation tips](https://github.com/GRTLCollaboration/GRChombo/wiki/Visualisation-tips). Feel free to add to them!
-
-There are a number of example scripts for processing GRChombo files using the VisIt command line here:
-
-https://github.com/GRChombo/Postprocessing_tools/tree/master/VisItTools
