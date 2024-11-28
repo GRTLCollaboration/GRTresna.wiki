@@ -27,7 +27,7 @@
   -  [[Convergence testing - JOSU/MATT | Convergence testing ]] 
 
 
-[[Modifying GRTresna | Modifying GRTresna]]
+[[Structure of GRTresna | Structure of GRTresna]]
 
   -  [[Structure of the code | Structure of the code]]
 
