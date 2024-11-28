@@ -14,9 +14,7 @@ Assuming your hdf5 data is on a remote cluster, you have three options:
 
 1. Download the hdf5 files to a local machine (or more likely onto an external hard drive connected to it, since the files are large) and run them directly there. (The command for copying files is `scp` or better `rsync` which allows you to restart if interrupted).
 
-2. Install (or module load) VisIt and run it in command line mode either directly on the login nodes or by submitting a batch job. Some example scripts and the appropriate run command for this can be found here:
-
-https://github.com/GRChombo/Postprocessing_tools/tree/master/VisItTools
+2. Install (or module load) VisIt and run it in command line mode either directly on the login nodes or by submitting a batch job. Some example scripts and the appropriate run command for this can be found [here](https://github.com/GRChombo/Postprocessing_tools/tree/master/VisItTools).
 
 This is usually the best option for systems with a firewall preventing outgoing connections (e.g. Marenostrum, SupermucNG). One can generate png files or videos which can then be transferred to one's local machine using scp or by mounting the remote server using the sshfs command.
 
