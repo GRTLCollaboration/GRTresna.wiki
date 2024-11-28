@@ -10,7 +10,7 @@ You should simply need to uncomment the line
 
 in the `params.txt` file, to provide the full path to your `InitialConditionsFinal.3d.hdf5` file. The examples are set up so that the relevant parameters of the grid, such as `L` and `N` match. If you amend these values you will need to amend them in the GRChombo params file accordingly. 
 
-Note that the code can cope with a change in the mesh hierarchy between the solver and the evolution code, but will expect the fundamental features, like the domain size and coarsest resolution, to be the same. It also expects the naming of the user variables to be the same as the output variables of the solver. In general if you don't do this you will get an informative error in the `pout.*` files of the evolution code.
+Note that the code can cope with a change in the mesh hierarchy between the solver and the evolution code, but will expect the fundamental features, like the domain size and coarsest resolution, to be the same. It also expects the naming of the user variables to be the same as the output variables of the solver. In general if you don't do this you will get a (reasonably) informative error in the `pout.*` files of the evolution code.
 
 ## For the ScalarFieldCosmo example
 
