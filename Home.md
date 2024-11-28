@@ -16,7 +16,7 @@ You will need to follow the [[Getting started|Getting started]] and [[Running th
 
 * *I have some experience in numerical relativity and want to understand how to use and amend the code for my research project*
 
-You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Running the examples|Running the examples]] and [[Modifying GRTresna|Modifying GRTresna]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRTL motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
+You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Running the examples|Running the examples]] and [[Making your own examples|Making your own examples]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRTL motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 * *I use GRTresna and I want to report a bug*
 
