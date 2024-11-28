@@ -1,6 +1,6 @@
 Go to one of the subdirectories of the Example folders, e.g. `/ScalarFieldBH` and type:
 
-    make all
+    make all -j 4
 
 Assuming this compiles with no errors, an executable will have been produced with a name which depends on your compiler options but will look something like:
 
