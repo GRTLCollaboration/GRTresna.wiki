@@ -14,9 +14,11 @@
 
   -  [[Compiling GRTresna]]
 
-  -  [[Run the executable | Run the executable]]
+  -  [[Run the examples | Run the executable]]
 
   -  [[Visualising outputs | Visualising outputs]] 
+
+  -  [[Using the outputs in GRChombo | Using the outputs in GRChombo]]
 
 [[Making your own examples | Making your own examples]]
 
