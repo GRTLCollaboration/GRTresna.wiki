@@ -22,7 +22,7 @@
 
 [[Making your own examples | Making your own examples]]
 
-  -  [[Guide to parameters | Guide to parameters]]
+  -  [[Guide to parameters NEEDS WORK | Guide to parameters]]
 
   -  [[Modifying the examples | Modifying the examples]] 
 
