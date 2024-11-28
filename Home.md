@@ -12,11 +12,13 @@ In particular, if you are a supervisor planning to ask your student to work with
 
 * *I want to know how to compile and run some examples to see how it works, like binary black hole or cosmology initial data*
 
-You will need to follow the [[Getting started|Getting started]] and [[Running the examples|Running the examples]] parts of the wiki. It is designed to be worked through sequentially and assumes only a basic knowledge of the command line at the level of a new PhD student (we've all been there...). Note that although some guidance on laptop compilation is given, to run any kind of meaningful example you will need access to a high performance computing cluster as the files generated are very large and memory intensive.
+You will need to follow the [[Getting started|Getting started]] and [[Making your own examples|Making your own examples]] parts of the wiki. It is designed to be worked through sequentially and assumes only a basic knowledge of the command line at the level of a new PhD student (we've all been there...). The two existing examples in GRTresna - a scalar field profile around a BH and a cosmological scalar field spacetime - both interface directly with particular Examples in the [GRChombo](https://github.com/GRTLCollaboration/GRChombo) NR code, so that you should be able to take the hdf5 output of this code, and provide it as the restart file for the evolution code in these examples.
+
+Note that although some guidance on laptop compilation is given, to run any kind of meaningful example you will need access to a high performance computing cluster as the files generated are very large and memory intensive.
 
 * *I have some experience in numerical relativity and want to understand how to use and amend the code for my research project*
 
-You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Running the examples|Running the examples]] and [[Making your own examples|Making your own examples]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRTL motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
+You will probably still need to follow the compilation instructions in [[Getting started|Getting started]] before moving on to the sections on [[Making your own examples|Making your own examples]]. We then give more detailed guidance on the code structure and particular aspects you may want to modify in [[Structure of GRTresna|Structure of GRTresna]]. These pages only give a broad outline of the structure of the code and our design philosophy for new examples. If you need further guidance you should [[contact us | Contact us]], and we will do our best to help. (However, note that the informal GRTL motto is "if you want it, you build it".) Please note our [[License | License]] and [[Citation | Citation]] guidance.
 
 * *I use GRTresna and I want to report a bug*
 
