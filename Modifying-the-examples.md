@@ -20,7 +20,7 @@ Now, you are ready to make the example your own.
 
 ### Parameters
 
-In the `params.txt`, you can change the solver, filesystem, grid and boundary conditions parameters of the example. Please have a look at [[Guide to parameters | Guide to parameters]] for a description of these parameters.
+In the `params.txt`, you can change most of setup of the solver, filesystem, grid and boundary conditions for the example, and also specify the black hole parameters. Please have a look at [[Guide to parameters | Guide to parameters]] for a more detailed description of these parameters.
 
 For example, you can add a second black hole simply by modifiying the parameters for the second black hole (i.e. setting the mass to 1.0 and the spin to 0.5), and giving it a location separate from the first one.
 
