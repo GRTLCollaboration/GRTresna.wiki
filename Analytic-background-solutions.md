@@ -1,4 +1,4 @@
-In GRTresna we are free to include non trivial solutions for the transverse traceless parts of the extrinsic curvature $\bar A_{ij}$, and to the conformal factor of the spatial metric, $\psi$.
+In GRTresna we are free to include non trivial solutions for the transverse traceless parts of the extrinsic curvature $\bar A_{ij}$, and to the conformal factor of the spatial metric, $\psi$, where their laplacians are analytically zero and thus do not need to be included in the numerical calculation of those quantities.
 
 In the current version of the code we include Bowen York data (see below), but we have designed the code to make it possible to extend or replace this with other solutions. In particular one could implement large perturbations that in the small amplitude limit would be gravitational wave-like data, as has been done previously in cosmological scenarios in [this paper](https://inspirehep.net/literature/2612925) and [this one](https://inspirehep.net/literature/1644318).
 
@@ -32,4 +32,6 @@ For such boosted and/or rotating black holes, the data will no longer solve the 
 
 $` \bar{D}^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$
 
-and so one needs to numerically solve that with the full $A_{ij}$ solutions as the source (that is, the Bowen York terms do need to be included here, unlike in the momentum constraint).
+and so one needs to numerically solve this with the full $A_{ij}$ solutions as the source (that is, the Bowen York terms do need to be included here, unlike in the momentum constraint).
+
+Similarly the analytic solution for $\psi$ for which $D^2 \psi=0$ is included in the Hamiltonian and Momentum constraints analytically wherever the conformal factor is evaluated, but is not included when its Laplacian is calculated.
