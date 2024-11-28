@@ -6,6 +6,8 @@ The code has been designed so that the following aspects of the existing example
 * Change in the scalar field potential, including its shape and mass/self interaction parameters
 * Change in the black hole parameters (including up to two BHs) 
 
+For more advanced modifications, like adding a matter type or a new method, you will need to see the following section [[Structure of GRTresna|Structure of GRTresna]].
+
 Here we will describe how we modify `ScalarFieldBH`, as an example.
 
 ### Creating a new example
