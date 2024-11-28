@@ -1,4 +1,4 @@
-Go to one of the subdirectories of the Example folders, for example, `/KerrBHScalarField` and type:
+Go to one of the subdirectories of the Example folders, e.g. `/ScalarFieldBH` and type:
 
     make all
 
