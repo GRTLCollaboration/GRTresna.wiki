@@ -2,11 +2,11 @@ After compiling Chombo, GRTresna can be cloned and compiled.
 
 To clone the repository, use the command
 
-    https://github.com/GRChombo/InitialConditionSolver_public.git
+    https://github.com/GRChombo/GRTresna.git
 
 or, if using SSH authentication,
 
-    git@github.com:GRChombo/InitialConditionSolver_public.git
+    git@github.com:GRChombo/GRTresna.git
 
 If you plan to make significant changes to the code, we recommend you create your own fork, so that you can store your updates to the code. Please do not create branches in the GRTresna repository unless you have contacted us about an update.
 
