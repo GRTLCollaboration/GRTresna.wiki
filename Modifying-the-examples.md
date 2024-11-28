@@ -1,31 +1,35 @@
-In this part, we will play with the existing examples by modifying them a bit. For instance, we will choose `KerrBHScalarField` to be modified.
+The code has been designed so that the following aspects of the existing examples can be very straightforwardly modified within the Example folder:
+
+* Change of parameters for the domain size, resolution, grid hierarchy etc
+* Change in the matter profile for the scalar field and its conjugate momentum
+* Change in the boundary conditions (periodic or asymptotically flat)
+* Change in the scalar field potential, including its shape and mass/self interaction parameters
+* Change in the black hole parameters (including up to two BHs) 
+
+Here we will describe how we modify `ScalarFieldBH`, as an example.
 
 ## Modifying existing examples
 
-Go to the Examples folder and copy the whole folder of an example and rename it. In this case `KerrBHScalarField`, you can simply use the following command,
+Go to the Examples folder and copy the whole folder of the example that most closely matches the one you want to create and rename it. In this case, to copy `ScalarFieldBH`, you can simply use the following command,
 
-    cp -r KerrBHScalarField/ myCoolerKerrBHScalarField/
+    cp -r ScalarFieldBH myCoolerScalarFieldBH
 
 Before diving into your creativity, you might want to change the main file name `Main_KerrScalar.cpp` to `Main_myCoolerKerrScalar.cpp` and `ebase = Main_myCoolerKerrScalar` in `GNUmakefile`.
 
-Now, you are ready to mess around with the example.
+Now, you are ready to make the example your own.
 
 ### Parameters
 
-In the `params.txt`, you can change the solver, filesystem, grid and boundary conditions parameters of the example. Please have a look at [[Guide to parameters | Guide to parameters]] for a comprehensive description of these parameters.
+In the `params.txt`, you can change the solver, filesystem, grid and boundary conditions parameters of the example. Please have a look at [[Guide to parameters | Guide to parameters]] for a description of these parameters.
+
+For example, you can add a second black hole simply by modifiying the parameters for the second black hole (i.e. setting the mass to 1.0 and the spin to 0.5), and giving it a location separate from the first one.
 
 ### Matter Profile and Potential
 
-The default scalar field profiles are set as Gaussian functions, both for the field profile and the momentum, with a quadratic potential. These can be changed within the `MyMatterFunctions.cpp` to the new profiles and potential of your interests. 
+The default scalar field profiles are set as Gaussian functions, both for the field profile and the momentum, with a quadratic potential. These can be changed within the `MyMatterFunctions.cpp` to whatever profiles and potential you are interested in. 
 
-***
+This file also gives you the ability to add new parameters that you can read in from the `params.txt` file to support your new profiles or potential, e.g. adding a self interaction strength as well as a scalar mass.
 
-The `make all` command should have created an executable called something like:
+The executable can then be run as described in [[Running the examples|Running the examples]]
 
-`Main_myCoolerKerrScalar3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex`
-
-Before executing this binary, the file parameters `output_path` and `pout_path` should be set as the full paths to wherever you would like their respective outputs.
-
-The executable can then be run locally or submitted via a batch script on a remote cluster. Examples of how to do this are given in [Running Examples - GRChombo Wiki](https://github.com/GRChombo/GRChombo/wiki/Running-examples).
-
-Once your own version of the example runs without error, you can do a convergence test to see if the result initial condition data is converged. To do so, simply follow the instructions given in [[Convergence testing | Convergence testing]].
+**It is essential to do a convergence test to see if the resulting initial condition data is correct. Getting a "small" constraint violation tells you nothing - it should converge at the appropriate rate (second order, subject to caveats) when the resolution is increased, otherwise it is likely that you have a bug. Further instructions are given in [[Convergence testing | Convergence testing]].**
