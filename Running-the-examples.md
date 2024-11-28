@@ -2,7 +2,7 @@ Go to one of the subdirectories of the Example folders, e.g. `/ScalarFieldBH` an
 
     make all -j 4
 
-Assuming this compiles with no errors, an executable will have been produced with a name which depends on your compiler options but will look something like:
+Assuming this compiles with no errors, an executable will have been produced with a name that depends on your compiler options but will look something like:
 
     Main_KerrScalar3d_ch.Linux.64.mpiicpc.ifort.OPTHIGH.MPI.OPENMPCC.COSMA8.Intel2022.ex
 
