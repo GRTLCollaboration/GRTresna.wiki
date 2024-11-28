@@ -28,4 +28,4 @@ Or if you have only made small changes
 
     make clean
 
-may be sufficient.
+may be sufficient. You will then need to `make all` to recompile.
