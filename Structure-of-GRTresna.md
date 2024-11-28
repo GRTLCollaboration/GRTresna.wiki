@@ -1,10 +1,12 @@
-For those who want to modify GRTresna, whether it is modifying the code in a serious way, adding a new method or a new matter type, one should (at least) have a look at [[Structure of the code | Structure of the code]]. This will give an idea of how the solver was structured and where to find each specific part of code/file/directory as one might want to edit/add/do something cool. 
+Here we give some more detail on the structure of GRTresna. This will be useful for those who want to modify GRTresna in a more significant way, e.g. adding a new method or a new matter type. 
 
-Examples of modifying GRTresna can be found in the following sections.
+In [[Overview of the code | Overview of the code]] we give an idea of how the solver was structured and where to find each specific part of code/file/directory that one might want to edit/add/do something cool with. 
 
-- [[Adding matter types | Adding matter types]] 
+Particular features of GRTresna can be found in the following sections.
 
-- [[Adding solver method | Adding solver method]]
+- [[Matter types | Matter types]] 
 
-- [[Adding analytic background solutions | Adding analytic background solutions]]
+- [[Solver method | Solver method]]
+
+- [[Analytic background solutions | Analytic background solutions]]
 
