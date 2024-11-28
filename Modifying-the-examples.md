@@ -8,7 +8,7 @@ The code has been designed so that the following aspects of the existing example
 
 Here we will describe how we modify `ScalarFieldBH`, as an example.
 
-## Modifying existing examples
+### Creating a new example
 
 Go to the Examples folder and copy the whole folder of the example that most closely matches the one you want to create and rename it. In this case, to copy `ScalarFieldBH`, you can simply use the following command,
 
@@ -30,6 +30,8 @@ The default scalar field profiles are set as Gaussian functions, both for the fi
 
 This file also gives you the ability to add new parameters that you can read in from the `params.txt` file to support your new profiles or potential, e.g. adding a self interaction strength as well as a scalar mass.
 
-The executable can then be run as described in [[Running the examples|Running the examples]]
+### Next steps
+
+The executable can then be compiled and run as described in [[Running the examples|Running the examples]]
 
 **It is essential to do a convergence test to see if the resulting initial condition data is correct. Getting a "small" constraint violation tells you nothing - it should converge at the appropriate rate (second order, subject to caveats) when the resolution is increased, otherwise it is likely that you have a bug. Further instructions are given in [[Convergence testing | Convergence testing]].**
