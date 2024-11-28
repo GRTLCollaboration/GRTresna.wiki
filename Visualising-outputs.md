@@ -12,7 +12,7 @@ For Mac and Windows there are installers, for Linux you should download the tar 
 
 Assuming your hdf5 data is on a remote cluster, you have three options:
 
-1. Download the hdf5 files to a local machine (or more likely onto an external hard drive connected to it, since the files are large) and run them directly there. (The command for copying files is scp).
+1. Download the hdf5 files to a local machine (or more likely onto an external hard drive connected to it, since the files are large) and run them directly there. (The command for copying files is `scp` or better `rsync` which allows you to restart if interrupted).
 
 2. Install (or module load) VisIt and run it in command line mode either directly on the login nodes or by submitting a batch job. Some example scripts and the appropriate run command for this can be found here:
 
