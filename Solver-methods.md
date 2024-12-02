@@ -2,9 +2,9 @@
 
 The elliptic solver aims to solve a set of couple elliptic equations, of the form
 
-$$ {\bf a} ~ \delta^{ij} \partial_i \partial_j {\bf X} - {\bf b} ~ {\bf X} = {\bf R}$$
+$$ {\bf a} ~ \delta^{ij} \partial_i \partial_j {X} - {\bf b} ~ {X} = {\bf S}$$
 
-Here $a$ and $b$ are coefficients that may be functions of the variables, and $R$ is the "right hand side" or "rhs", which again may (and most likely will in GR) be a complicated function of the variables. 
+Here ${\bf a}$ and ${\bf b}$ are coefficients that may be functions of the variables, and ${\bf S}$ is the source or "right hand side"/"rhs", which again may (and most likely will in GR) be a complicated function of the variables. 
 
 **Note on linearisation**
 
