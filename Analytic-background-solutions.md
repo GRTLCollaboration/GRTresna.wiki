@@ -1,10 +1,10 @@
-In GRTresna we are free to include non trivial solutions for the transverse traceless parts of the extrinsic curvature $\bar A_{ij}$, and to the conformal factor of the spatial metric, $\psi$, where their laplacians are analytically zero and thus do not need to be included in the numerical calculation of those quantities.
+In GRTresna we are free to include non trivial analytic solutions for the transverse traceless parts of the extrinsic curvature $\bar A_{ij}$, and to the conformal factor of the spatial metric, $\psi$, where the associated laplacians (or vector laplacians) are analytically zero and thus do not need to be included in the numerical calculation of those quantities.
 
-In the current version of the code we include Bowen York data (see below), but we have designed the code to make it possible to extend or replace this with other solutions. In particular one could implement large perturbations that in the small amplitude limit would be gravitational wave-like data, as has been done previously in cosmological scenarios in [this paper](https://inspirehep.net/literature/2612925) and [this one](https://inspirehep.net/literature/1644318).
+In the current version of the code we include Bowen York data as an example (see below), but we have designed the code to make it possible to extend or replace this with other solutions. In particular one could implement large $A_{ij}$ perturbations that in the small amplitude limit would be gravitational wave-like data, as has been done previously in cosmological scenarios in [this paper](https://inspirehep.net/literature/2612925) and [this one](https://inspirehep.net/literature/1644318). This could be done by modifying `Source/Core/PsiAndAijFunctions.cpp` appropriately to add a different analytic solution, and perhaps switching between them using an additional parameter.
 
 ### Bowen York data
 
-This is currently implemented in the file `Source/Core/Curvature.cpp`.
+This is currently implemented in the file `Source/Core/PsiAndAijFunctions.cpp`.
 
 [Bowen and York](https://inspirehep.net/literature/163193) found closed form solutions to the momentum constraint equation
 
