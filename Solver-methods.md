@@ -2,7 +2,7 @@
 
 The elliptic solver aims to solve a set of couple elliptic equations, of the form
 
-    $ \vec{a} \delta^{ij} \partial_i \partial_j \vec{X} - \vec{b} \vec{X} = \vec{R}$
+    $$ \vec{a} \delta^{ij} \partial_i \partial_j \vec{X} - \vec{b} \vec{X} = \vec{R}$$
 
 Here $a$ and $b$ are coefficients that may be functions of the variables, and $R$ is the "right hand side" or "rhs", which again may (and most likely will in GR) be a complicated function of the variables. 
 
