@@ -33,9 +33,9 @@
 
   -  [[Overview of the code | Overview of the code]]
 
-  -  [[Matter types | Matter types]]
-
   -  [[Solver methods | Solver methods]]
+
+  -  [[Matter types | Matter types]]
 
   -  [[Analytic background solutions| Analytic background solutions]]
 
