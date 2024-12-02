@@ -32,7 +32,7 @@ The methods themselves are coded in the `Source/Method` folder. Each method defi
 
 - `read_params` : reads the appropriate parameters from the params.txt file 
 
-- `solve_analytic` : computes $K$, $\bar_Aij$, and the ADM components of the EM tensor, $\rho$ $S_i$ and $S_{ij}$.
+- `solve_analytic` : computes $K$, $\bar{A}_{ij}$, and the ADM components of the EM tensor, $\rho$ $S_i$ and $S_{ij}$.
 
 - `set_elliptic_terms` : sets the RHS of the constraint equations and the aCoef (multiplying the constraint variable in the equation) 
 
