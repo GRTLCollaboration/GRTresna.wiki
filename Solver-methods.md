@@ -1,14 +1,14 @@
 ### Basic principle of the solver
 
-The elliptic solver aims to solve a set of couple elliptic equations, of the form
+The multigrid elliptic solver we use aims to solve a set of coupled elliptic equations, each of the form
 
 $$ {\bf a} ~ \delta^{ij} \partial_i \partial_j {X} - {\bf b} ~ {X} = {\bf S}$$
 
-Here ${\bf a}$ and ${\bf b}$ are coefficients that may be functions of the variables, and ${\bf S}$ is the source or "right hand side"/"rhs", which again may (and most likely will in GR) be a complicated function of the variables. 
+Here ${\bf a}$ and ${\bf b}$ are coefficients that may be complicated functions of the matter input, and ${\bf S}$ is the source or "right hand side"/"rhs", which again may (and most likely will in GR) be a complicated function of the inputs. 
 
-**Note on linearisation**
+Any equation given to the solver has to be linearised to cast it in the form above, if not already linear, since the coefficients cannot depend on the solver variables themselves. Where linearised, we start with a guess for the variable $\psi_0$, and we solve for a correction $\delta \psi$ and update it over a series of non linear steps. This allows us to use the value of $\psi_0$ at the previous step, in places where it appears in the coefficients and source. That is, the coefficients will depend on $\psi_0$ but not $\delta \psi$. If the solver converges, $\delta \psi$ should tend to zero over the non linear steps.
 
-Any equation given to the solver has to be linearised, if not already linear. For example, in the **Hybrid CTTK** method, the equation for $\psi$ is linearised, but the equations for V1, V2 and V3 are already linear, so they are implemented as such (see the [CTTK article](https://arxiv.org/pdf/2207.03125)). Whether the equation is linearised or not will affect how the corresponding variable is updated after each solver round, since for a linearised equation what is actually being solved is the change in the variable, e.g. $\delta \psi$. The variable updates are done in the function `update_psi0` in `Source/Core/Grids.cpp`. 
+For example, in the **Hybrid CTTK** method, the equation for $\psi$ is linearised, but the equations for V1, V2 and V3 are already linear, so they are implemented as such (see the [CTTK article](https://arxiv.org/pdf/2207.03125)). Whether the equation is linearised or not will affect how the corresponding variable is updated after each solver round, since for a linearised equation what is actually being solved is the change in the variable, e.g. $\delta \psi$. The variable updates are done in the function `update_psi0` in `Source/Core/Grids.cpp`. 
 
 ### Current solver methods
 
@@ -26,7 +26,7 @@ Then, the command `make realclean` should be used on the terminal after which th
 
 ### Creating a new solver method
 
-To create a new solver method, one needs to create a class that provides methods for calculating the `rhs`, `aCoef` and `bCoef` values throughout the grid. These need to be defined for all the variables to be solved for. Probably the easiest way to do this is to copy and amend one of the existing example methods (e.g., `CTTK.hpp`/`CTTK.impl.hpp`).
+To create a new solver method, one needs to create a class that provides methods for calculating the `rhs`, `aCoef` and `bCoef` values throughout the grid. These need to be defined for each of the variables to be solved for. Probably the easiest way to do this is to copy and amend one of the existing example methods (e.g., `CTTK.hpp`/`CTTK.impl.hpp`).
 
 The methods themselves are coded in the `Source/Method` folder. Each method defines a class, with five corresponding functions. The functions and the variables defined through them are listed below: 
 
