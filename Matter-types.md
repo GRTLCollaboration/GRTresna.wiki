@@ -2,7 +2,7 @@
 The public version of the solver currently only implements a real-valued scalar field. However, it is templated over the type of matter, and so it should be straightforward to switch to another type. The steps below can be followed to achieve this.
 
 
-We start with codes that have to be changed outside of the `Examples` folder.
+We start with the source code that that needs to be added outside of the `Examples` folder. Note that as a basic principle one should mainly add new classes and avoid modifying the existing source code except where absolutely necessary.
 
 ## Matter class
 The scalar field description is located at `ScalarField.hpp`, `ScalarField.cpp`, and `ScalarFieldUserVariables.hpp` in `Source/Matter`. We start by copy-and-pasting these three files. Rename them to describe the new matter type, and don't forget to change the header guards.
