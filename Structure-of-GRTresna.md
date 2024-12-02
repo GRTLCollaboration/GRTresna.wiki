@@ -4,9 +4,9 @@ In [[Overview of the code | Overview of the code]] we give an idea of how the so
 
 Particular features of GRTresna can be found in the following sections.
 
-- [[Matter types | Matter types]] 
-
 - [[Solver methods | Solver methods]]
+
+- [[Matter types | Matter types]] 
 
 - [[Analytic background solutions | Analytic background solutions]]
 
