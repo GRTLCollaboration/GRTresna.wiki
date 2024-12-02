@@ -2,7 +2,7 @@
 
 The multigrid elliptic solver we use aims to solve a set of coupled elliptic equations, each of the form
 
-$$ {\bf a} ~ \delta^{ij} \partial_i \partial_j {X} - {\bf b} ~ {X} = {\bf S}$$
+$$ {\bf a}(x) ~ {X} + {\bf b}(x) ~ \delta^{ij} \partial_i \partial_j {X} = {\bf S}(x)$$
 
 Here ${\bf a}$ and ${\bf b}$ are coefficients that may be complicated functions of the matter input, and ${\bf S}$ is the source or "right hand side"/"rhs", which again may (and most likely will in GR) be a complicated function of the inputs. 
 
