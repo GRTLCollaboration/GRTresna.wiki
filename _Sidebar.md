@@ -22,11 +22,11 @@
 
 [[Making your own examples | Making your own examples]]
 
-  -  [[Guide to parameters NEEDS WORK | Guide to parameters]]
+  -  [[Guide to parameters | Guide to parameters]]
 
   -  [[Modifying the examples | Modifying the examples]] 
 
-  -  [[Convergence testing NEEDS WORK | Convergence testing ]] 
+  -  [[Convergence testing | Convergence testing ]] 
 
 
 [[Structure of GRTresna | Structure of GRTresna]]
