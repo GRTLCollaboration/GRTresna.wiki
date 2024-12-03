@@ -18,6 +18,6 @@ where $\epsilon$ is the value of the constraint at that point, $\Delta$ is the r
 
 In the output file `Ham_and_Mom_error.txt` you can find the norm of the relative error of the Hamiltonian and momentum constraints for each iteration of the solver. Although this is indicative of the reduction in constraint errors as the solver progresses, **it is highly important that you also check the convergence of the final output as above**. That is, you should confirm that the solution shows the expected 2nd order convergence as you increase the resolution. 
 
-##TODO: include plot + scripts
+## TODO: include plot + scripts
 
  
