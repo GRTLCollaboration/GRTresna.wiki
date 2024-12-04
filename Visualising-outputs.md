@@ -45,7 +45,7 @@ The most useful plots for our data are Pseudocolour plots, using the Operators->
 
 For example, here is a Pseudocolour plot, sliced through the middle of the y axis of the trace of the extrinsic curvature (K) from the `InitialConditionsFinal.3d.hdf5` file for the cosmology example in GRTresna:
 
-**ADD PLOT HERE**
+<img width="771" alt="ScalarFieldBHSolver" src="https://github.com/user-attachments/assets/3e70846d-9674-4af8-9940-f2b2c463cbe3">
 
 There are VisIt tutorials which will help to discover all the functionality, see for example the ATPESC 2016 workshop which also has a YouTube video [here](http://www.visitusers.org/index.php?title=Short_Tutorial).
 
