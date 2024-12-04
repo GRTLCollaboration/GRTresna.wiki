@@ -43,7 +43,7 @@ VisIt has a GUI interface, so it is (sort of) intuitive. Opening a file should a
 
 The most useful plots for our data are Pseudocolour plots, using the Operators->Slice operators to view a slice (adjust the intercept to the centre of the grid) and Operators->Elevate to make the plot 3D, but the things you can do with VisIt are pretty limitless.
 
-For example, here is a Pseudocolour plot, sliced through the middle of the y-axis of the trace of the extrinsic curvature (K) from the `InitialConditionsFinal.3d.hdf5` file for the ScalarFieldBH example in GRTresna:
+For example, here is a Pseudocolour plot, sliced through the middle of the y-axis of the trace of the extrinsic curvature (K) from the `InitialDataFinal.3d.hdf5` file for the ScalarFieldBH example in GRTresna:
 
 <img width="772" alt="ScalarFieldBHSolvernew" src="https://github.com/user-attachments/assets/c31a197f-4d72-4971-847a-be3f5ba4874b">
 
