@@ -36,4 +36,8 @@ This file also gives you the ability to add new parameters that you can read in 
 
 The executable can then be compiled and run as described in [[Running the examples|Running the examples]]
 
-**It is essential to do a convergence test to see if the resulting initial condition data is correct. Getting a "small" constraint violation tells you nothing - it should converge at the appropriate rate (second order, subject to caveats) when the resolution is increased, otherwise it is likely that you have a bug. Further instructions are given in [[Convergence testing | Convergence testing]].**
+**It is essential to do a convergence test to see if the resulting initial condition data is correct. Getting a "small" constraint violation tells you nothing**
+- it should converge at the appropriate rate (second order, subject to caveats) when the resolution is increased, otherwise it is likely that you have a bug. 
+- it should be "small" when compared to the dominant source in the constraint equations. For example, Ham/(16pi*rho) ~ 0.01 would correspond to a 1% error.
+
+**Further instructions are given in [[Convergence testing | Convergence testing]].**
