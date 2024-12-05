@@ -4,4 +4,4 @@ The citation for the GRTresna papers we have submitted for review in JOSS is:
 
 [tbc]
 
-You should also cite [this CTTK paper](https://inspirehep.net/literature/2107173) if you use that method.
+The two methods currently available are CTTK and hybrid-CTTK, so you should also consider citing [this CTTK paper](https://inspirehep.net/literature/2107173) if you use any of these.
