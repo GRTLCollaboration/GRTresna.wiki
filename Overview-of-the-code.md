@@ -16,7 +16,7 @@ The various method classes live in `Source/Methods`. The methods take the chosen
 
 ## Matter classes
 
-The various matter classes live in `Source/Matter`. Like the methods, they are expected to contain a struct (called `params_t`) containing all matter-specific parameters, a function which reads these parameters, and a `compute_emtensor()` function to compute the stress-energy tensor at a specific point (given the grid variables). They may contain additional functions that are needed in `compute_emtensor`, such as configurations for the various fields and momenta (e.g., `my_phi_function()` and `my_Pi_function()` for the `ScalarField` example).
+The various matter classes live in `Source/Matter`. Like the methods, they are expected to contain a struct (called `params_t`) containing all matter-specific parameters, a function which reads these parameters, and a `compute_emtensor()` function to compute the stress-energy tensor at a specific point (given the grid variables). They may contain additional functions that are needed in `compute_emtensor`, such as configurations for the various fields and momenta (e.g., `my_phi_function()` and `my_Pi_function()` for the `ScalarField` example). JCA: THIS NEEDS TO BE UPDATED. these functions live in the examples now.
 
 ## Variables
 
