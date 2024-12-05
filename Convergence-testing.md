@@ -1,4 +1,4 @@
-_A numerical calculation done at only one resolution without studying how the solution behaves as the resolution is increased is **meaningless**_ -- Miguel Alcubierre, Section 9.11 of "Introduction to 3+1 Numerical Relativity".
+_A numerical calculation done at only one resolution without studying how the solution behaves as the resolution is increased is **meaningless**_ – Miguel Alcubierre, Section 9.11 of "Introduction to 3+1 Numerical Relativity".
 
 Convergence tests are a key step of any numerical simulation. They help validate the solution and provide an estimate of the numerical error. In the context of GRTresna, these tests are crucial not only for ensuring the existence of a solution but also to confirm that the solution satisfies the Hamiltonian and momentum constraints. It is important to remember that just seeing that the constraint violation is "small" is not sufficient to verify that the solver is working correctly - it needs to decrease at the right rate to be sure that the error comes from the finite derivative approximations and not other sources (e.g. code bugs).
 
