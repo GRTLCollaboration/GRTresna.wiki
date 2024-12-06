@@ -41,7 +41,7 @@ The basic difference between the two methods is that in the Hybrid approach the 
 
 The desired method is chosen in the `GNUMakefile`, by leaving the line with the desired method uncommented and commenting out the other options. For example, for using the Hybrid CTTK method, this line should be used:
 
-cxxcppflags = -DUSE_CTTKHybrid
+ ```cxxcppflags = -DUSE_CTTKHybrid
 
 Then, the command `make realclean` should be used on the terminal after which the whole solver should be recompiled so that the desired method is implemented in the compilation.
 
