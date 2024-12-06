@@ -5,6 +5,7 @@ The code has been designed so that the following aspects of the existing example
 * Change in the boundary conditions (periodic or asymptotically flat)
 * Change in the scalar field potential, including its shape and mass/self interaction parameters
 * Change in the black hole parameters (including up to two BHs) 
+* Switching the solver method between the existing CTTK and CTTKHybrid
 
 For more advanced modifications, like adding a matter type or a new method, you will need to review the section [[Structure of GRTresna|Structure of GRTresna]].
 
@@ -31,6 +32,10 @@ For example, you can add a second black hole simply by modifiying the parameters
 The default scalar field profiles are set as Gaussian functions, both for the field profile and the momentum, with a quadratic potential. These can be changed within the `MyMatterFunctions.cpp` to whatever profiles and potential you are interested in. 
 
 This file also gives you the ability to add new parameters that you can read in from the `params.txt` file to support your new profiles or potential, e.g. adding a self interaction strength as well as a scalar mass.
+
+### Switching the solver method between the existing CTTK and CTTKHybrid
+
+xxx
 
 ### Next steps
 
