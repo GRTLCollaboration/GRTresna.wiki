@@ -37,7 +37,7 @@ This file also gives you the ability to add new parameters that you can read in 
 
 The current version of the solver supports the use of two different methods for solving the constraint equations: CTTK and Hybrid CTTK. See [this article](https://arxiv.org/pdf/2207.03125) for full details of each approach.
 
-The basic difference between the two methods is that in the Hybrid approach the conformal factor $\psi$ varies in response to the $\bar{A}_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant (ie 1), and the variation in K absorbs the $\bar{A}_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes. In principle, both can be used in either case, but often one provides better convergence in certain cases.
+The basic difference between the two methods is that in the Hybrid approach the conformal factor $\psi$ varies in response to the $A_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant (ie 1), and the variation in K absorbs the $A_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes. In principle, both can be used in either case, but often one provides better convergence in certain cases.
 
 The desired method is chosen in the `GNUMakefile`, by leaving the line with the desired method uncommented and commenting out the other options. For example, for using the Hybrid CTTK method, this line should be used:
 
