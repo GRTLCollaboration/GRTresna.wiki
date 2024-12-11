@@ -1,4 +1,4 @@
-Go to one of the subdirectories of the Example folders, e.g. `Examples/ScalarFieldBH` and type:
+Go to one of the subdirectories of the Example folders, e.g. [`Examples/ScalarFieldBH`](https://github.com/GRTLCollaboration/GRTresna/tree/main/Examples/ScalarFieldBH) and type:
 
     make all -j 4
 
