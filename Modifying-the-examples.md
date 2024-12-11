@@ -9,7 +9,7 @@ The code has been designed so that the following aspects of the existing example
 
 For more advanced modifications, like adding a matter type or a new method, you will need to review the section [[Structure of GRTresna|Structure of GRTresna]].
 
-Here we will describe how we modify `ScalarFieldBH`, as an example.
+Here we will describe how we modify [`ScalarFieldBH`](https://github.com/GRTLCollaboration/GRTresna/tree/main/Examples/ScalarFieldBH), as an example.
 
 ### Creating a new example
 
@@ -17,7 +17,7 @@ Go to the Examples folder and copy the whole folder of the example that most clo
 
     cp -r ScalarFieldBH myCoolerScalarFieldBH
 
-Before diving into your creativity, you might want to change the main file name `Main_KerrScalar.cpp` to `Main_myCoolerKerrScalar.cpp` and `ebase = Main_myCoolerKerrScalar` in `GNUmakefile`.
+Before diving into your creativity, you might want to change the main file name `Main_ScalarFieldBH.cpp` to `Main_myCoolerScalarFieldBH.cpp` and `ebase = Main_myCoolerScalarFieldBH` in `GNUmakefile`.
 
 Now, you are ready to make the example your own.
 
