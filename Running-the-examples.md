@@ -29,7 +29,7 @@ Your job will also output files called `pout.*` for each processor. Looking at t
 
     verbose = 1
 
-in `params.txt`. These files will also tell you how many boxes are being processed by each processor - for good load balancing and to avoid using more processors than you need, ideally all the processors should have one (or several) boxes each, and there should be at least one per processor. 
+in [`params.txt`](https://github.com/GRTLCollaboration/GRTresna/blob/main/Examples/ScalarFieldBH/params.txt). These files will also tell you how many boxes are being processed by each processor - for good load balancing and to avoid using more processors than you need, ideally all the processors should have one (or several) boxes each, and there should be at least one per processor. 
 
 **Note that Chombo does not adjust the box sizes automatically based on the number of processes you choose so you almost certainly need to adjust them for your specific application and job configuration to avoid wasting resources and/or achieve good speeds.** 
 
