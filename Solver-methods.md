@@ -12,13 +12,13 @@ For example, in the **Hybrid CTTK** method, the equation for $\psi$ is linearise
 
 All the current methods require some non linear iterations, because although the individual equations are linear, they are coupled such that updates of the Hamiltonian constraint affect the momentum constraint at the next step and vice versa. 
 
-Please refer to the [CTTK article](https://arxiv.org/pdf/2207.03125) for more detailed explanations of these points.
+Please refer to the [CTTK article](https://arxiv.org/abs/2207.03125) for more detailed explanations of these points.
 
 ### Current solver methods
 
-The current version of the solver supports the use of two different methods for solving the constraint equations: **CTTK** and **Hybrid CTTK**. See [this article](https://arxiv.org/pdf/2207.03125) for full details of each approach.  
+The current version of the solver supports the use of two different methods for solving the constraint equations: **CTTK** and **Hybrid CTTK**. See [this article](https://arxiv.org/abs/2207.03125) for full details of each approach.  
 
-The basic difference between the two methods is that in the Hybrid approach the conformal factor $psi$ varies in response to the $A_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant $\psi = 1$, and the variation in $K$ absorbs the $A_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes. In principle, both can be used in either case, but often one provides better convergence in certain cases.
+The basic difference between the two methods is that in the Hybrid approach the conformal factor $\psi$ varies in response to the $A_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant $\psi = 1$, and the variation in $K$ absorbs the $A_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes. In principle, both can be used in either case, but often one provides better convergence in certain cases.
 
 ### Setting the solver method
 
