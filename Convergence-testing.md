@@ -28,6 +28,6 @@ One of the main differences between the ScalarFieldCosmo and ScalarFieldBH examp
 
 Note that the spikes correspond to the AMR boundaries across the grid, which in this case correspond to having `max_level = 3` refinement levels.
 
-If you are reproducing this approach using a modified version of GRTresna and the solution does not converge at the right rate (i.e. you find the lines do not match), you should increase the resolution, or check for bugs in the code.
+If you are trying to reproduce these tests using a modified version of GRTresna and the solution does not converge at the right rate (i.e. you find the lines do not match), you should increase the resolution, or check for bugs in the code.
 
  
