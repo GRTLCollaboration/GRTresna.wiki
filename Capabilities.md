@@ -23,3 +23,6 @@ The following are things for which we know code exists in some form with some me
 * Proca fields - these will be added by Zipeng Wang (JHU)
 
 * Read in data from text files - these methods will be added by Areef Waeming (QMUL)
+
+* Compatible with the _Cartoon method_ - this will be added by Josu Aurrekoetxea (MIT)
+
