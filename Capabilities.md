@@ -16,7 +16,7 @@ Whilst for matter sources we currently only include a scalar field, the methods 
 
 The following are things for which we know code exists in some form with some member(s) of the collaboration. Our goal is always to add code to the public repository after a reasonable period of testing (usually within 6 months of a research article using the code has been accepted for publication). However, there is sometimes a lag in this happening since we have higher standards for public code that often necessitate a rewrite of even working and well-tested code. If you plan to develop one of these features we suggest you [[Contact us | Contact us]] to see if we already have code that we can share with you (at your own risk!).
 
-* XCTS - this alternative solution method is being implemented by Liina Cheng-Jukko (KCL)
+* XCTS - this alternative solution method is being implemented by Liina Chung-Jukko (KCL)
 
 * Non conformal flatness - this is being developed by Sam Brady (QMUL)
 
