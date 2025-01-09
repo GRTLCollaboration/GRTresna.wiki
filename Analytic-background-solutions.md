@@ -34,4 +34,4 @@ $` \bar{D}^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$
 
 and so one needs to numerically solve this with the full $A_{ij}$ solutions as the source (that is, the Bowen York terms do need to be included here, unlike in the momentum constraint).
 
-Similarly the analytic solution for $\psi$ for which $D^2 \psi=0$ is included in the Hamiltonian and Momentum constraints analytically wherever the conformal factor is evaluated, but is not included when its Laplacian is calculated.
+Similarly the analytic solution for $\psi$ for which $\partial^2 \psi=0$ is included in the Hamiltonian and Momentum constraints analytically wherever the conformal factor is evaluated, but is not included when its Laplacian is calculated.
