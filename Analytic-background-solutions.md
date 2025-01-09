@@ -30,7 +30,7 @@ $` \bar{A}^{ij}_\mathrm{L} = \frac{3}{2r^2}\left[n^i\mathcal{P}^j + n^j\mathcal{
 
 For such boosted and/or rotating black holes, the data will no longer solve the Hamiltonian constraint
 
-$` \bar{D}^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$
+$` \partial^2\psi  + \frac{1}{8}\psi^{-7} \bar{A}_{ij}\bar{A}^{ij} = 0 `$
 
 and so one needs to numerically solve this with the full $A_{ij}$ solutions as the source (that is, the Bowen York terms do need to be included here, unlike in the momentum constraint).
 
