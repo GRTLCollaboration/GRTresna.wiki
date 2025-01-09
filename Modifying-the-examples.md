@@ -27,17 +27,17 @@ In the `params.txt`, you can change most of setup of the solver, filesystem, gri
 
 For example, you can add a second black hole simply by modifiying the parameters for the second black hole (i.e. setting the mass to 1.0 and the spin to 0.5), and giving it a location separate from the first one.
 
-### Matter Profile and Potential
+### Matter profile and scalar potential
 
-The default scalar field profiles are set as Gaussian functions, both for the field profile and the momentum, with a quadratic potential. These can be changed within the `MyMatterFunctions.cpp` to whatever profiles and potential you are interested in. 
+The default scalar field profiles are set as Gaussian functions, both for the field profile and the momentum, with a quadratic potential. These can be changed within the `MyMatterFunctions.cpp` to whatever profiles and scalar potential you are interested in. 
 
 This file also gives you the ability to add new parameters that you can read in from the `params.txt` file to support your new profiles or potential, e.g. adding a self interaction strength as well as a scalar mass.
 
 ### Switching the solver method between the existing CTTK and CTTKHybrid methods
 
-The current version of the solver supports the use of two different methods for solving the constraint equations: CTTK and Hybrid CTTK. See [this article](https://arxiv.org/pdf/2207.03125) for full details of each approach.
+The current version of the solver supports the use of two different methods for solving the constraint equations: CTTK and Hybrid CTTK. See [this article](https://arxiv.org/abs/2207.03125) for full details of each approach.
 
-The basic difference between the two methods is that in the Hybrid approach the conformal factor $\psi$ varies in response to the $A_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant (ie 1), and the variation in K absorbs the $A_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes. In principle, both can be used in either case, but often one provides better convergence in certain cases.
+The basic difference between the two methods is that in the Hybrid approach the conformal factor $\psi$ varies in response to the $A_{ij}$ sources in the Hamiltonian constraint, whereas in the CTTK method it is simply set to a constant (i.e. 1), and the variation in K absorbs the $A_{ij}$ sources. CTTK Hybrid is usually the default for black hole spacetimes, whereas the CTTK method is mainly used in periodic/cosmological spacetimes, or when it is important to maintain a fixed ratio between the gradient and kinetic/potential densities of the scalar field. In principle, both can be used in either case, but often one provides better convergence in certain cases.
 
 The desired method is chosen in the `GNUMakefile`, by leaving the line with the desired method uncommented and commenting out the other options. For example, for using the Hybrid CTTK method, this line should be used:
 
