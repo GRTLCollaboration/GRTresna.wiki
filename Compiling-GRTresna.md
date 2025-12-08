@@ -16,7 +16,7 @@ The `CHOMBO_HOME` shell variable should then be set as the (absolute) path to th
 
 This can also be added to the `.bashrc` or `.profile` file in your home directory so it is set automatically each time you login.
 
-To compile the solver, navigate to the GRTresna example folder to be used and run
+To compile the solver, navigate to the GRTresna example folder to be used (e.g. GRTresna/Examples/ScalarFieldCosmo/) and run
 
     make all -j 8
 
